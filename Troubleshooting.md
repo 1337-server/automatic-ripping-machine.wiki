@@ -29,7 +29,7 @@ When a disc is inserted, udev rules should launch a script (scripts/arm_wrapper.
   qsv_265
   qsv_264
   ```
- If none of these are showing, you need to install Intel Media SDK [MediaSDK](https://github.com/Intel-Media-SDK/MediaSDK) and its requirements & install the correct driver for your graphics.
+ If none of these are showing, you need to install Intel Media SDK [MediaSDK](https://github.com/Intel-Media-SDK/MediaSDK) and its requirements & install the correct driver for your graphics. **You also may need to recompile HandBrake from source depending on your distro**
 
 - If they are showing are you using the correct profile ? For QSV there are 2 built in profiles you can use 
 
@@ -55,8 +55,11 @@ When a disc is inserted, udev rules should launch a script (scripts/arm_wrapper.
 
 - Make sure you only install drivers for your own graphics card. Installing incorrect drivers can cause issues with AMD VCE (personally mesa-vulkan-drivers caused a headache, your own may vary)
 
+- Did you compile HandBrakeCLI from source ? Currently VCE in not enabled by default by any distro. To enable VCE you **MUST** Compile from source with the --enable-vce flag set. You can see an example of the code [HERE](https://github.com/1337-server/automatic-ripping-machine/blob/v2.2_dev_ubuntu/scripts/ubuntu-quicksync.sh)
+
+
 ## I cant get NVIDIA NVENC to work
- - lol next joke plz
+ - I have no idea, and i cant test
 
 ## Other problems
 - Check ARM log files 
