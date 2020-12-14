@@ -1,7 +1,7 @@
 ## Overview
 
 There are various ways to setup ARM, the simplest would be to use the scripts inside the scrips folder. However these are not perfect and can sometimes fail.
-The best way to setup ARM for a new user is to follow along from here [HERE](blank.com).
+The best way to setup ARM for a new user is to follow along from here [Debian](https://github.com/1337-server/automatic-ripping-machine/wiki/Setting-up-ARM-manually-(Debian-OMV)) or [Ubuntu](https://github.com/1337-server/automatic-ripping-machine/wiki/Setting-up-ARM-manually-(Ubuntu))
 
 ## Install Script For OpenMediaVault/Debian
 
