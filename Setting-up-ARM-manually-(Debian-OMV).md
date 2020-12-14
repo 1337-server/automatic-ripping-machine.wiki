@@ -1,0 +1,150 @@
+
+
+## Manual Install Guide
+
+## Pre-Install (only if necessary)
+
+If you have a new DVD drive that you haven't used before, some require setting the region before they can play anything.  Be aware most DVD players only let you change the region a handful (4 or 5?) of times then lockout any further changes.  If your region is already set or you have a region free DVD drive you can skip this step.
+
+```bash
+sudo apt-get install regionset
+sudo regionset /dev/sr0
+```
+
+## Install
+
+**Setup 'arm' user and ubuntu basics:**
+
+Sets up graphics drivers, does Ubuntu update & Upgrade, gets Ubuntu to auto set up driver, and finally installs and setups up avahi-daemon
+```
+groupadd arm
+useradd -m arm -g arm -G cdrom
+passwd arm
+echo -e "${RED}Installing git${NC}"
+apt-get install git wget
+apt-get install build-essential pkg-config libc6-dev libssl-dev libexpat1-dev libavcodec-dev libgl1-mesa-dev qtbase5-dev zlib1g-dev
+
+```
+
+**Set up repos and install dependencies**
+
+```
+mkdir /makeMKV
+cd /makeMKV
+
+wget https://www.makemkv.com/download/makemkv-bin-1.15.3.tar.gz
+wget https://www.makemkv.com/download/makemkv-oss-1.15.3.tar.gz
+
+echo -e "${RED}Extracting MakeMKV${NC}"
+tar xvzf makemkv-oss-1.15.3.tar.gz
+tar xvzf makemkv-bin-1.15.3.tar.gz
+
+cd makemkv-oss-1.15.3
+./configure
+make
+sudo make install
+
+cd ../makemkv-bin-1.15.3
+make
+sudo make install
+apt install ffmpeg
+apt install handbrake-cli libavcodec-extra
+apt install libdvdcss2
+apt install abcde flac imagemagick glyrc cdparanoia
+apt install at
+apt install python3 python3-pip
+apt install libcurl4-openssl-dev libssl-dev  
+apt install libdvd-pkg
+wget http://download.videolan.org/pub/debian/stable/libdvdcss2_1.2.13-0_amd64.deb
+wget http://download.videolan.org/pub/debian/stable/libdvdcss_1.2.13-0.debian.tar.gz
+wget http://ftp.us.debian.org/debian/pool/contrib/libd/libdvd-pkg/libdvd-pkg_1.4.0-1-2_all.deb
+sudo dpkg -i libdvdcss2_1.2.13-0_amd64.deb
+sudo dpkg -i libdvd-pkg_1.4.0-1-2_all.deb
+apt --fix-broken install
+dpkg-reconfigure libdvd-pkg
+apt install default-jre-headless
+apt install eject
+
+```
+
+**Install and setup ARM**
+
+```
+cd /opt
+mkdir arm
+chown arm:arm arm
+chmod 775 arm
+##my updated version
+git clone https://github.com/1337-server/automatic-ripping-machine.git arm
+###stock
+#git clone https://github.com/automatic-ripping-machine/automatic-ripping-machine.git arm
+chown -R arm:arm arm
+cd arm
+# TODO: Remove below line before merging to master
+git checkout v2.2_dev
+pip3 install setuptools
+apt-get install python3-dev python3-pip python3-venv python3-wheel -y
+pip3 install wheel
+pip3 install -r requirements.txt 
+ln -s /opt/arm/setup/51-automedia.rules /lib/udev/rules.d/
+ln -s /opt/arm/setup/.abcde.conf /home/arm/
+cp docs/arm.yaml.sample arm.yaml
+mkdir /etc/arm/
+ln -s /opt/arm/arm.yaml /etc/arm/
+```
+
+**Set up drives**
+
+  Create mount point for each dvd drive.
+  If you don't know the device name try running `dmesg | grep -i -E '\b(dvd|cd)\b'`.  The mountpoint needs to be /mnt/dev/<device name>.
+  So if your device name is `sr0`, set the mountpoint with this command:
+  ```bash
+  sudo mkdir -p /mnt/dev/sr0
+  ```
+  Repeat this for each device you plan on using with ARM.
+
+  Create entries in /etc/fstab to allow non-root to mount dvd-roms
+  Example (create for each optical drive you plan on using for ARM):
+  ```
+  /dev/sr0  /mnt/dev/sr0  udf,iso9660  user,noauto,exec,utf8  0  0
+  ```
+  OR as root
+  ```
+  echo -e "\n/dev/sr0  /mnt/dev/sr0  udf,iso9660  user,noauto,exec,utf8  0  0 \n" >> /etc/fstab
+  ```
+
+**Installing the ARMui service**
+Create a new service file
+```sudo nano /etc/systemd/system/armui.service ``` 
+
+Then put this in the file
+```
+[Unit]
+Description=Arm service
+## Added to force armui to wait for network
+After=network-online.target
+Wants=network-online.target
+[Service]
+Type=simple
+## Add your path to your logfiles if you want to enable logging
+## Remember to remove the # at the start of the line
+#StandardOutput=append:/PATH-TO-MY-LOGFILES/WebUI.log
+#StandardError=append:/PATH-TO-MY-LOGFILES/WebUI.log
+Restart=always
+RestartSec=3
+ExecStart=python3 /opt/arm/arm/runui.py
+[Install]
+WantedBy=multi-user.target
+```
+
+Now we can reload the rules and start the arm service with
+```
+sudo systemctl daemon-reload
+sudo systemctl enable armui
+sudo systemctl start armui
+```
+
+
+
+
+Setup is now complete! Reboot...
