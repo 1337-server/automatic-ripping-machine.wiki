@@ -1,0 +1,71 @@
+# Troubleshooting
+
+## My arm wont start when i insert a disc ?
+
+When a disc is inserted, udev rules should launch a script (scripts/arm_wrapper.sh) that will launch ARM.  Here are some basic troubleshooting steps:
+- Look for empty.log.  
+  - Everytime you eject the cdrom, an entry should be entered in empty.log like:
+  ```
+  [2018-08-05 11:39:45] INFO ARM: main.<module> Drive appears to be empty or is not ready.  Exiting ARM.
+  ```
+  - Empty.log should be in your logs directory as defined in your arm.yaml file.  If there is no empty.log file, or entries are not being entered when you eject the cdrom drive, then udev is not launching ARM correctly.  Check the instructions and make sure the symlink to 51-automedia.rules is set up right.  I've you've changed the link or the file contents you need to reload your udev rules with:
+  ```
+  sudo udevadm control --reload-rules 
+  ```
+- Make sure the user arm has write permission to the location you have set in your arm.yaml
+    You can test these permission by inserting a disc and running (remember to replace sr0 with the name of your own device)
+	
+    `sudo -u arm /usr/bin/python3 /opt/arm/arm/ripper/main.py -d sr0`
+
+
+## I cant get Intel QuickSync to work
+
+- To check if **Intel QuickSync** is enabled and is set up correctly you can run
+   ```
+    HandBrakeCLI --help | grep -A12 "Select video encoder"
+   ```
+  You should see some entries with
+  ```
+  qsv_265
+  qsv_264
+  ```
+ If none of these are showing, you need to install Intel Media SDK [MediaSDK](https://github.com/Intel-Media-SDK/MediaSDK) and its requirements & install the correct driver for your graphics.
+
+- If they are showing are you using the correct profile ? For QSV there are 2 built in profiles you can use 
+
+
+`H.265 QSV 2160p 4K` or `H.265 QSV 1080p`
+
+
+## I cant get AMD VCE to work
+
+- To check if **AMD VCE** is enabled and is set up correctly you can run
+   ```
+    HandBrakeCLI --help | grep -A12 "Select video encoder"
+   ```
+  You should see some entries with
+  ```
+  vce_h264
+  vce_h265
+  ```
+ If none of these are showing, you need to install the amdgpu-pro drivers  & amf-amdgpu-pro package. You will also need to install the Vulkan SDK. 
+
+- If they are showing are you using the correct profile ? For VCE there is only 1 built in profiles you can use 
+`H.264 VCE 1080p`
+
+- Make sure you only install drivers for your own graphics card. Installing incorrect drivers can cause issues with AMD VCE (personally mesa-vulkan-drivers caused a headache, your own may vary)
+
+## I cant get NVIDIA NVENC to work
+ - lol next joke plz
+
+## Other problems
+- Check ARM log files 
+  - The default location is /home/arm/logs/ (unless this is changed in your arm.yaml file) and is named after the dvd. These are very verbose.  You can filter them a little by piping the log through grep.  Something like 
+  ```
+  cat <logname> | grep ARM:
+  ```  
+    This will filter out the MakeMKV and HandBrake entries and only output the ARM log entries.
+  - You can change the verbosity in the arm.yaml file.  DEBUG will give you more information about what ARM is trying to do.  Note: please run a rip in DEBUG mode if you want to post to an issue for assistance.  
+  - Ideally, if you are going to post a log for help, please delete the log file, and re-run the disc in DEBUG mode.  This ensures we get the most information possible and don't have to parse the file for multiple rips.
+
+If you need any help feel free to open an issue.  Please see the above note about posting a log.
