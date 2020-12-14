@@ -1,0 +1,90 @@
+
+
+## Manual Install Guide
+
+## Pre-Install (only if necessary)
+
+If you have a new DVD drive that you haven't used before, some require setting the region before they can play anything.  Be aware most DVD players only let you change the region a handful (4 or 5?) of times then lockout any further changes.  If your region is already set or you have a region free DVD drive you can skip this step.
+
+```bash
+sudo apt-get install regionset
+sudo regionset /dev/sr0
+```
+
+## Install
+
+**Setup 'arm' user and ubuntu basics:**
+
+Sets up graphics drivers, does Ubuntu update & Upgrade, gets Ubuntu to auto set up driver, and finally installs and setups up avahi-daemon
+```bash
+sudo apt upgrade -y && sudo apt update -y 
+***optional (was not required for me): sudo add-apt-repository ppa:graphics-drivers/ppa
+sudo apt install avahi-daemon -y && sudo systemctl restart avahi-daemon
+sudo apt install ubuntu-drivers-common -y && sudo ubuntu-drivers install 
+sudo reboot
+# Installation of drivers seems to install a full gnome desktop, and it seems to set up hibernation modes.
+# It is optional to run the below line (Hibernation may be something you want.)
+	sudo systemctl mask sleep.target suspend.target hibernate.target hybrid-sleep.target
+sudo groupadd arm
+sudo useradd -m arm -g arm -G cdrom
+sudo passwd arm 
+  <enter new password>
+```
+
+**Set up repos and install dependencies**
+
+```bash
+sudo apt-get install git -y
+sudo add-apt-repository ppa:heyarje/makemkv-beta
+sudo add-apt-repository ppa:stebbins/handbrake-releases
+
+NumOnly=$(cut -f2 <<< `lsb_release -r`) && case $NumOnly in "16.04" ) sudo add-apt-repository ppa:mc3man/xerus-media;; "18.04" ) sudo add-apt-repository ppa:mc3man/bionic-prop;; "20.04" ) sudo add-apt-repository ppa:mc3man/focal6;; *) echo "error in finding release version";; esac
+
+sudo apt update -y && \
+sudo apt install makemkv-bin makemkv-oss -y && \
+sudo apt install handbrake-cli libavcodec-extra -y && \
+sudo apt install abcde flac imagemagick glyrc cdparanoia -y && \
+sudo apt install at -y && \
+sudo apt install python3 python3-pip -y && \
+sudo apt-get install libcurl4-openssl-dev libssl-dev -y && \
+sudo apt-get install libdvd-pkg -y && \
+sudo dpkg-reconfigure libdvd-pkg && \
+sudo apt install default-jre-headless -y
+```
+
+**Install and setup ARM**
+
+```bash
+cd /opt
+sudo mkdir arm
+sudo chown arm:arm arm
+sudo chmod 775 arm
+sudo git clone https://github.com/automatic-ripping-machine/automatic-ripping-machine.git arm
+sudo chown -R arm:arm arm
+cd arm
+sudo pip3 install -r requirements.txt 
+sudo cp /opt/arm/setup/51-automedia.rules /etc/udev/rules.d/
+sudo ln -s /opt/arm/setup/.abcde.conf /home/arm/
+sudo cp docs/arm.yaml.sample arm.yaml
+sudo mkdir /etc/arm/
+sudo ln -s /opt/arm/arm.yaml /etc/arm/
+```
+
+**Set up drives**
+
+  Create mount point for each dvd drive.
+  If you don't know the device name try running `dmesg | grep -i -E '\b(dvd|cd)\b'`.  The mountpoint needs to be /mnt/dev/<device name>.
+  So if your device name is `sr0`, set the mountpoint with this command:
+  ```bash
+  sudo mkdir -p /mnt/dev/sr0
+  ```
+  Repeat this for each device you plan on using with ARM.
+
+  Create entries in /etc/fstab to allow non-root to mount dvd-roms
+  Example (create for each optical drive you plan on using for ARM):
+  ```
+  /dev/sr0  /mnt/dev/sr0  udf,iso9660  user,noauto,exec,utf8  0  0
+  ```
+
+
+Setup is now complete! Reboot...
