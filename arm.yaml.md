@@ -7,17 +7,17 @@ However for clarity they are listed here.
 They include 
 
   - UDF disc check
-  - Contacting OMdb/auto identify movies or series
+  - Contacting [OMdb](http://www.omdbapi.com/)/auto identify movies or series
   - HandBrake Settings (profile, arguments, and file extention)
   - MakeMKV settings (rip method, arguments)
-  - A manual wait time (useful for overriding the OMdb identify or disc mode override)
+  - A manual wait time (useful for overriding the OMdb identify or disc mode)
   - Enable or disable ripping of the same disc
-  - Media directory settings (identified, unidentified, raw disc files)
+  - Media directory settings (identified, unidentified, raw disc files locations)
   - All of the logging level settings and directory
   - The ARM web-server ip and port
   - Emby notification/server details (allowing emby refresh after rips)
   - Notification settings (Pushbullet, IFTTT, Pushover)
-  - Apprise yaml file location (allows notifications to discord, slack,telegram,kodi, and lots of others)
+  - The location of your [apprise.yaml](https://github.com/1337-server/automatic-ripping-machine/wiki/apprise.yaml) (allows notifications to discord, slack, telegram, kodi, and lots of others)
 
 
 
