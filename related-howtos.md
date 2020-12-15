@@ -1,4 +1,4 @@
-**Warning! Some of these may be old and no longer updated**
+**Warning! Some of these may be old and outdated**
 
 ARM under LXC / Proxmox: 
 
