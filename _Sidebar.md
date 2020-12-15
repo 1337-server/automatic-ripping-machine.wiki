@@ -35,7 +35,8 @@
 
 
 **More Info**
-
+   - [Related Projects and HowTos](https://github.com/1337-server/automatic-ripping-machine/wiki/related-howtos)
+   - [Hardware/OS HowTo's](https://github.com/1337-server/automatic-ripping-machine/wiki/VMware)
    - [ARM workflow diagram](https://github.com/1337-server/automatic-ripping-machine/wiki/workflow-diagram)
    - [The ARM Change log](https://github.com/1337-server/automatic-ripping-machine/wiki/Change-Log)
    - [The ARM License](https://github.com/1337-server/automatic-ripping-machine/blob/2.2_dev/LICENSE)
