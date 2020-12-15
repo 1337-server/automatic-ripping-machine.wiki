@@ -25,6 +25,7 @@
 
    - [Adding AMD VCE Support](https://github.com/1337-server/automatic-ripping-machine/wiki/amd-vce)
 
+   - [NVIDIA NVENC support](https://github.com/1337-server/automatic-ripping-machine/wiki/nvidia)
 
 **Troubleshooting**
 
