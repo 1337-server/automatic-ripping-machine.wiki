@@ -1,0 +1,77 @@
+# Adding AMD VCE Support
+
+## Hardware/Software Requirements
+ - AMD Radeon RX 400, 500, Vega/II, Navi series GPU or better
+ - Ubuntu Linux 18.04.3 or later
+ - AMD Radeon Software for Linux version 19.20
+ - Manually install the amf-amdgpu-pro package included with the AMD drivers
+
+If you have these you can continue...
+
+
+Currently no distros enable AMD VCE by default in their packages of HandBrake/CLI. Not Even HandBrake themselves have it enabled for linux. It is considered bleeding edge and highly experimental. VCE support needs to be added manually, this means rebuilding HandBrake from source.
+
+## Ubuntu 20.04
+I have made a script that will Install all the requirements for Intel QSV & enable AMD VCE from the HandBrake build.
+**This is only tested on Ubuntu 20.04**
+You can either follow along the [commands](https://github.com/1337-server/automatic-ripping-machine/blob/v2.2_dev_ubuntu/scripts/ubuntu-quicksync.sh) or you can run:
+
+ ```
+ sudo apt install wget
+ wget https://github.com/1337-server/automatic-ripping-machine/blob/v2.2_dev_ubuntu/scripts/ubuntu-quicksync.sh 
+ sudo chmod +x ubuntu-quicksync.sh
+ sudo ./ubuntu-quicksync.sh
+ ```
+ Remember to `reboot` to complete installation.
+ 
+This script installs some additional requirements for Intel QSV, and was for Ubuntu if you would like to only enable VCE. 
+You can use these commands 
+
+``` 
+## Handbrake -  We use this one for the VCE preset; the normal handbrake repo doesnt include and profiles for VCE
+git clone https://github.com/1337-server/HandBrake.git && cd HandBrake
+./configure --disable-gtk --enable-qsv --enable-vce --launch-jobs=$(nproc) --launch
+sudo make --directory=build install
+```
+
+But you will need to make you sure have all the dependencies for your own distro. 
+
+## Other distros/linux version
+
+You can find full details for your own version from the Official HandBrake Documentation  [**HERE**](https://handbrake.fr/docs/en/1.3.0/developer/build-linux.html)
+You will need to install all the dependencies, then run
+
+``` 
+## Handbrake -  We use this one for the VCE preset; the normal handbrake repo doesnt include and profiles for VCE
+git clone https://github.com/1337-server/HandBrake.git && cd HandBrake
+./configure --disable-gtk --enable-qsv --enable-vce --launch-jobs=$(nproc) --launch
+sudo make --directory=build install
+```
+
+
+## After installation
+
+`HandBrakeCLI --help | grep -A12 "Select video encoder"`
+
+If VCE is enabled should give something similar to 
+
+```
+   -e, --encoder <string>  Select video encoder:
+                               x264
+                               x264_10bit
+                               vce_h264
+                               x265
+                               x265_10bit
+                               x265_12bit
+                               vce_h265
+                               mpeg4
+                               mpeg2
+                               VP8
+                               VP9
+HandBrake has exited.
+
+```
+
+
+## HandBrake Official Documentation 
+For more detailed information you can read through the official HandBrake documentation [HandBrake Building for linux](https://handbrake.fr/docs/en/1.3.0/developer/build-linux.html)
