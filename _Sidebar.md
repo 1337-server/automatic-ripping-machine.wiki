@@ -9,6 +9,10 @@
 
    - [Open Media Vault](https://github.com/1337-server/automatic-ripping-machine/wiki/Setting-up-ARM-manually-(Debian-OMV))
 
+   - [Open Media Vault/ Debian (Install script)](https://github.com/1337-server/automatic-ripping-machine/wiki/Setting-up-ARM-script-(Debian-OMV))
+
+   - [Ubuntu 20.04 (install script)](https://github.com/1337-server/automatic-ripping-machine/wiki/Setting-up-ARM-script-(Ubuntu))
+
 **[Configuration](https://github.com/1337-server/automatic-ripping-machine/wiki/Configuring-ARM)**
 
    - [arm.yaml](https://github.com/1337-server/automatic-ripping-machine/wiki/arm.yaml)
