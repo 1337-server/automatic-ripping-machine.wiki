@@ -1,17 +1,8 @@
-Nvidia NVENC support comes with HandBrake
+Nvidia NVENC support comes with HandBrake, All you need to do is check that you have a GeForce GTX Pascal (1050+) and RTX Turing (1650+, 2060+) series GPU or later gpu. And that your drivers are updated to at least 418.81 or later.
 
 You can use one of the 2 built in profiles in your arm.yaml config.
 
-
-```
-    H.265 NVENC 2160p 4K
-        Nvidia NVENC hardware accelerated H.265 video (up to 2160p)
-        and AAC stereo audio, in an MP4 container.
-    H.265 NVENC 1080p
-        Nvidia NVENC hardware accelerated H.265 video (up to 1080p)
-        and AAC stereo audio, in an MP4 container.
-```
-
+`H.265 NVENC 2160p 4K` OR `H.265 NVENC 1080p`
 
 
 ## HandBrake Official Documentation 
