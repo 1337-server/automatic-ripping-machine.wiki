@@ -8,8 +8,6 @@
    - [Debian](https://github.com/1337-server/automatic-ripping-machine/wiki/Setting-up-ARM-manually-(Debian-OMV))
 
    - [Open Media Vault](https://github.com/1337-server/automatic-ripping-machine/wiki/Setting-up-ARM-manually-(Debian-OMV))
-   
-   - [ARM workflow diagram](https://github.com/1337-server/automatic-ripping-machine/wiki/workflow-diagram)
 
 **[Configuration](https://github.com/1337-server/automatic-ripping-machine/wiki/Configuring-ARM)**
 
@@ -36,9 +34,8 @@
    - [Contribute](http://github.com/1337-server/automatic-ripping-machine/wiki/Contribute)
 
 
+**More Info**
 
-
-
-**[The ARM Change log](https://github.com/1337-server/automatic-ripping-machine/wiki/Change-Log)**
-
-**[The ARM License](https://github.com/1337-server/automatic-ripping-machine/blob/2.2_dev/LICENSE)**
+   - [ARM workflow diagram](https://github.com/1337-server/automatic-ripping-machine/wiki/workflow-diagram)
+   - [The ARM Change log](https://github.com/1337-server/automatic-ripping-machine/wiki/Change-Log)
+   - [The ARM License](https://github.com/1337-server/automatic-ripping-machine/blob/2.2_dev/LICENSE)
