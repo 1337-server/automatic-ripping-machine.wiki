@@ -1,0 +1,24 @@
+# The arm.yaml config file
+
+ This is the config file for almost all changeable settings of ARM, all of these are very well documented in the file itself. 
+ 
+However for clarity they are listed here.
+
+They include 
+
+  - UDF disc check
+  - Contacting OMdb/auto identify movies or series
+  - HandBrake Settings (profile, arguments, and file extention)
+  - MakeMKV settings (rip method, arguments)
+  - A manual wait time (useful for overriding the OMdb identify or disc mode override)
+  - Enable or disable ripping of the same disc
+  - Media directory settings (identified, unidentified, raw disc files)
+  - All of the logging level settings and directory
+  - The ARM web-server ip and port
+  - Emby notification/server details (allowing emby refresh after rips)
+  - Notification settings (Pushbullet, IFTTT, Pushover)
+  - Apprise yaml file location (allows notifications to discord, slack,telegram,kodi, and lots of others)
+
+
+
+You can view the full file here  [arm.yaml](https://github.com/1337-server/automatic-ripping-machine/blob/2.2_dev/docs/arm.yaml.sample)
