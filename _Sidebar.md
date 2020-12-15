@@ -15,7 +15,7 @@
 
    - [apprise.yaml](https://github.com/1337-server/automatic-ripping-machine/wiki/apprise.yaml)
 
-**[Hardware Requirements ](https://github.com/1337-server/automatic-ripping-machine/wiki/Soon)**
+**[Hardware Requirements ](https://github.com/1337-server/automatic-ripping-machine/wiki/hardware-requirements)**
 
 
 **Troubleshooting**
