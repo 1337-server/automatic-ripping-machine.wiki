@@ -16,11 +16,11 @@ See: https://b3n.org/automatic-ripping-machine for a more detailed breakdown of 
     - Rip using MakeMKV or HandBrake (can rip all features or main feature)
     - Eject disc and queue up Handbrake transcoding when done
     - Transcoding jobs are asynchronously batched from ripping
-    - Send notifications on updates done via IFTTT, Pushbullet, Pushover, Discord, Slack, Telegram and many more! 
+    - Send notifications on updates via IFTTT, Pushbullet, Pushover, Discord, Slack, Telegram and many more! 
   - If audio (CD) - rip using abcde
   - If data (Blu-Ray, DVD, or CD) - make an ISO backup
 - Headless, designed to be run from a server
-- Can rip from multiple-optical drives in parallel
+- Rippping from multiple-optical drives in parallel
 - HTML UI to interact with ripping jobs, view logs, etc
 - Intel QuickSync support
 - NVIDIA NVENC support
