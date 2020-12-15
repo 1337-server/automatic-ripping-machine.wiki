@@ -33,9 +33,10 @@ When a disc is inserted, udev rules should launch a script (scripts/arm_wrapper.
 
 - If they are showing are you using the correct profile ? For QSV there are 2 built in profiles you can use 
 
+  - `H.265 QSV 2160p 4K`
+  - `H.265 QSV 1080p`
 
-`H.265 QSV 2160p 4K` or `H.265 QSV 1080p`
-
+- You can use HandBrakeCLI -z to show all the profiles available
 
 ## I cant get AMD VCE to work
 
@@ -51,7 +52,7 @@ When a disc is inserted, udev rules should launch a script (scripts/arm_wrapper.
  If none of these are showing, you need to install the amdgpu-pro drivers  & amf-amdgpu-pro package. You will also need to install the Vulkan SDK. 
 
 - If they are showing are you using the correct profile ? For VCE there is only 1 built in profiles you can use 
-`H.264 VCE 1080p`
+  - `H.264 VCE 1080p`
 
 - Make sure you only install drivers for your own graphics card. Installing incorrect drivers can cause issues with AMD VCE (personally mesa-vulkan-drivers caused a headache, your own may vary)
 
