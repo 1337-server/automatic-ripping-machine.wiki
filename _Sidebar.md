@@ -18,6 +18,25 @@
 **[Hardware Requirements ](https://github.com/1337-server/automatic-ripping-machine/wiki/Soon)**
 
 
-**[Troubleshooting](https://github.com/1337-server/automatic-ripping-machine/wiki/Troubleshooting)**
+**Troubleshooting**
 
    - [FAQ](https://github.com/1337-server/automatic-ripping-machine/wiki/FAQ)
+   - [General Troubleshooting](https://github.com/1337-server/automatic-ripping-machine/wiki/General-Troubleshooting)
+
+
+
+**Opening an issue**
+
+   - [Open An Issue Format](https://github.com/1337-server/automatic-ripping-machine/wiki/open-issue-formatting)
+
+**Contributing to ARM**
+   
+   - [Contribute](http://github.com/1337-server/automatic-ripping-machine/wiki/Contribute)
+
+
+
+
+
+**[The ARM Change log](https://github.com/1337-server/automatic-ripping-machine/wiki/Change-Log)**
+
+**[The ARM License](https://github.com/1337-server/automatic-ripping-machine/blob/2.2_dev/LICENSE)**
