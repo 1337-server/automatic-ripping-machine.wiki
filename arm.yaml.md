@@ -17,7 +17,7 @@ They include
   - The ARM web-server ip and port
   - Emby notification/server details (allowing emby refresh after rips)
   - Notification settings (Pushbullet, IFTTT, Pushover)
-  - The location of your [apprise.yaml](https://github.com/1337-server/automatic-ripping-machine/wiki/apprise.yaml) (allows notifications to discord, slack, telegram, kodi, and lots of others)
+  - The location of your [apprise.yaml](https://github.com/1337-server/automatic-ripping-machine/wiki/apprise.yaml) (allows notifications to Discord, Slack, Telegram, Kodi, and lots of others)
 
 
 
