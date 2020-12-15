@@ -6,7 +6,7 @@
 - One of the following OS installed
    - Ubuntu Server 18.04 - Needs Multiverse and Universe repositories
    - Debian 10 (buster)
-   - Open Media Vault
+   - Open Media Vault (5.x)
    - Ubuntu 20.04 - Needs Multiverse and Universe repositories
    - **Might work with other Linux distros but this isn't tested
 - One or more optical drives to rip Blu-Rays, DVDs, and CDs
