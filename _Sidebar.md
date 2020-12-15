@@ -1,7 +1,7 @@
 **[Home](https://github.com/1337-server/automatic-ripping-machine/wiki)**
 
 
-**[Installation](https://github.com/1337-server/automatic-ripping-machine/wiki/Setting-up-ARM-manually-(Ubuntu))**
+**Installation**
 
    - [Ubuntu](https://github.com/1337-server/automatic-ripping-machine/wiki/Setting-up-ARM-manually-(Ubuntu))
    
