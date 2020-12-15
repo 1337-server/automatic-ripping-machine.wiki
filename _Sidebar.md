@@ -8,6 +8,8 @@
    - [Debian](https://github.com/1337-server/automatic-ripping-machine/wiki/Setting-up-ARM-manually-(Debian-OMV))
 
    - [Open Media Vault](https://github.com/1337-server/automatic-ripping-machine/wiki/Setting-up-ARM-manually-(Debian-OMV))
+   
+   - [ARM workflow diagram] (https://github.com/1337-server/automatic-ripping-machine/wiki/workflow-diagram)
 
 **[Configuration](https://github.com/1337-server/automatic-ripping-machine/wiki/Configuring-ARM)**
 
