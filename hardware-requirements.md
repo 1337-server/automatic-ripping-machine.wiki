@@ -13,7 +13,7 @@
 - Lots of drive space (I suggest using a NAS like FreeNAS) to store your movies
 - Some free time to set everything up
 
-- For Intel QuickSync Video support you need 6th Gen CPU (Skylake) or newer
+- For Intel QuickSync Video support you need 6th Gen CPU (Skylake) or newer with QuickSync feature set
 - For AMD VCE support you need RX400, 500, Vega/II, Navi series GPU or better
 - For NVIDIA NVENC support you need GeForce GTX Pascal (1050+) and RTX Turing (1650+, 2060+) series GPU or better
 
