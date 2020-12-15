@@ -8,3 +8,7 @@ Ansible Role:
 
 - https://galaxy.ansible.com/jswetzen/automatic-ripping-machine/
 - https://github.com/jswetzen/automatic-ripping-machine-setup
+
+Dockers:
+
+- https://github.com/deekue/automatic-ripping-machine/tree/docker
