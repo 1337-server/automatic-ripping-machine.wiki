@@ -72,6 +72,6 @@ HandBrake has exited.
 
 ```
 
-
+Once you see your encoder is installed correctly you can now set `H.264 VCE 1080p` as your profile in your arm.yaml config and it will use hardware encoding to speed things up.
 ## HandBrake Official Documentation 
 For more detailed information you can read through the official HandBrake documentation [HandBrake Building for linux](https://handbrake.fr/docs/en/1.3.0/developer/build-linux.html)
