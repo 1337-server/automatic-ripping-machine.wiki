@@ -1,7 +1,7 @@
 
 # Auto Install Script For OpenMediaVault/Debian
 
-This is **not recommended** for first time installs. This was only really meant to be used to reinstall on an environment you know works fully with ARM
+This is **not recommended** for first time installs. This was only really intended to be used to reinstall on an environment you know works fully with ARM
 
 ## For the attended install use:
  ```
