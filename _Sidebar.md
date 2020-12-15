@@ -20,4 +20,4 @@
 
 **[Troubleshooting](https://github.com/1337-server/automatic-ripping-machine/wiki/Troubleshooting)**
 
-   - [FAQ](https://github.com/1337-server/automatic-ripping-machine/wiki/Soon)
+   - [FAQ](https://github.com/1337-server/automatic-ripping-machine/wiki/FAQ)
