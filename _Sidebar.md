@@ -11,7 +11,7 @@
 
 **[Configuration](https://github.com/1337-server/automatic-ripping-machine/wiki/Configuring-ARM)**
 
-   - [arm.yaml](https://github.com/1337-server/automatic-ripping-machine/wiki/Soon)
+   - [arm.yaml](https://github.com/1337-server/automatic-ripping-machine/wiki/arm.yaml)
 
    - [apprise.yaml](https://github.com/1337-server/automatic-ripping-machine/wiki/Soon)
 
