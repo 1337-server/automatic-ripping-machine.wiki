@@ -19,6 +19,9 @@
 
    - [apprise.yaml](https://github.com/1337-server/automatic-ripping-machine/wiki/apprise.yaml)
 
+   - [Adding Intel QSV](https://github.com/1337-server/automatic-ripping-machine/wiki/intel-qsv)
+
+
 **[Hardware Requirements ](https://github.com/1337-server/automatic-ripping-machine/wiki/hardware-requirements)**
 
 
