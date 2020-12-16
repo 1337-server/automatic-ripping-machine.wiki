@@ -2,7 +2,7 @@
 
 ## Hardware/Software Requirements
  - AMD Radeon RX 400, 500, Vega/II, Navi series GPU or better
- - Ubuntu Linux 18.04.3 or later
+ - Ubuntu Linux 20.04 or later
  - AMD Radeon Software for Linux version 19.20
  - Manually install the amf-amdgpu-pro package included with the AMD drivers
 
