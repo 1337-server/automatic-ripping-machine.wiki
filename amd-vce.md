@@ -73,5 +73,15 @@ HandBrake has exited.
 ```
 
 Once you see your encoder is installed correctly you can now set `H.264 VCE 1080p` as your profile in your arm.yaml config and it will use hardware encoding to speed things up.
+
+## If you want to use the original HandBrake repo
+
+This means you need pull the repo and manually edit [libhb/handbrake/preset_builtin.h](https://github.com/HandBrake/HandBrake/blob/master/libhb/handbrake/preset_builtin.h)
+to add a AMD VCE profile.
+
+Then you can build HandBrake and use it for ARM.
+
+The full instuctions to build HandBrake for your own distro can be found here [HandBrake Docs](https://handbrake.fr/docs/en/latest/developer/build-linux.html)
+
 ## HandBrake Official Documentation 
 For more detailed information you can read through the official HandBrake documentation [HandBrake Building for linux](https://handbrake.fr/docs/en/1.3.0/developer/build-linux.html)
