@@ -1,4 +1,3 @@
-# Changelog
 ## v2.2.0
  - Added Apprise notifications
   - Added more to the Basic web framework (flask_login)
