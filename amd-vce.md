@@ -28,9 +28,9 @@ This script installs some additional requirements for Intel QSV, and was for Ubu
 You can use these commands 
 
 ``` 
-## Handbrake -  We use this one for the VCE preset; the normal handbrake repo doesnt include and profiles for VCE
+## Handbrake -  We use this one for the VCE preset; the normal handbrake repo doesnt include any profiles for VCE
 git clone https://github.com/1337-server/HandBrake.git && cd HandBrake
-./configure --disable-gtk --enable-qsv --enable-vce --launch-jobs=$(nproc) --launch
+./configure --disable-gtk --enable-vce --launch-jobs=$(nproc) --launch
 sudo make --directory=build install
 ```
 
