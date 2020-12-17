@@ -1,3 +1,10 @@
+## v2.3.0
+
+ - A smaller more manageable update this time 
+  - Security (HandBrake.py was still outputting all api key and secrets to log file. This has now been fixed)
+  - Bugfix (Transcode limit is now respected) 
+  - Bugfix (Bluray disc with no titles will now be handled correctly and will not throw an exception ) 
+
 ## v2.2.0
  - Added Apprise notifications
   - Added more to the Basic web framework (flask_login)
