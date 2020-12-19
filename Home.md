@@ -17,10 +17,10 @@ See: https://b3n.org/automatic-ripping-machine for a more detailed breakdown of 
     - Eject disc and queue up Handbrake transcoding when done
     - Transcoding jobs are asynchronously batched from ripping
     - Send notifications on updates via IFTTT, Pushbullet, Pushover, Discord, Slack, Telegram and many more! 
-  - If audio (CD) - rip using abcde
+  - If audio (CD) - rip using abcde  (get discdata and album art form musicbrainz)
   - If data (Blu-Ray, DVD, or CD) - make an ISO backup
 - Headless, designed to be run from a server
-- Rippping from multiple-optical drives in parallel
+- Ripping from multiple-optical drives in parallel
 - HTML UI to interact with ripping jobs, view logs, etc
 - Intel QuickSync support
 - NVIDIA NVENC support
