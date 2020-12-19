@@ -1,6 +1,8 @@
 # The arm.yaml config file
 
- This is the config file for almost all changeable settings of ARM, all of these are very well documented in the file itself. 
+This is the config file for almost all changeable settings of ARM, all of these are very well documented in the file itself.  
+
+The default location for this file is `/opt/arm/arm.yaml` but it is linked to `/etc/arm/arm.yaml`
  
 However for clarity they are listed here.
 
