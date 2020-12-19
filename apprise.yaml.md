@@ -3,6 +3,9 @@
  This is the config file for apprise notifications, it only contains settings for the apprise notifications.
 Its **strongly** advised to set at least one of these up when first setting up ARM. These notifications make solving problems much easier. 
 
+
+The default location for this file is `/opt/arm/docs/apprise.yaml`
+
 [Apprise](https://github.com/caronc/apprise/wiki) does support more methods than are listed here. 
 If you would like a services added to ARM that is not yet listed here, please open an issue or submit a pull request.
 
