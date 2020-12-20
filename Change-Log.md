@@ -1,6 +1,7 @@
-## v2.3.0
+## Current pre-release v2.3.2
 
- - A smaller more manageable update this time 
+ - Added prettytables for logging
+ - Remove api/keys from the Config class string printout 
   - Security (HandBrake.py was still outputting all api key and secrets to log file. This has now been fixed)
   - Bugfix (Transcode limit is now respected) 
   - Bugfix (Bluray disc with no titles will now be handled correctly and will not throw an exception ) 
