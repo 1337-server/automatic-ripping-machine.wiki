@@ -13,7 +13,7 @@ sudo regionset /dev/sr0
 
 ## Install
 
-**Setup 'arm' user and ubuntu basics:**
+### Setup 'arm' user and ubuntu basics:
 
 Sets up graphics drivers, does Ubuntu update & Upgrade, gets Ubuntu to auto set up driver, and finally installs and setups up avahi-daemon
 ```bash
@@ -31,7 +31,7 @@ sudo passwd arm
   <enter new password>
 ```
 
-**Set up repos and install dependencies**
+### Set up repos and install dependencies
 
 ```bash
 sudo apt-get install git -y
@@ -52,7 +52,7 @@ sudo dpkg-reconfigure libdvd-pkg && \
 sudo apt install default-jre-headless -y
 ```
 
-**Install and setup ARM**
+### Install and setup ARM
 
 ```bash
 cd /opt
@@ -70,7 +70,7 @@ sudo mkdir /etc/arm/
 sudo ln -s /opt/arm/arm.yaml /etc/arm/
 ```
 
-**Set up drives**
+### Set up drives
 
   Create mount point for each dvd drive.
   If you don't know the device name try running `dmesg | grep -i -E '\b(dvd|cd)\b'`.  The mountpoint needs to be /mnt/dev/<device name>.
@@ -85,6 +85,39 @@ sudo ln -s /opt/arm/arm.yaml /etc/arm/
   ```
   /dev/sr0  /mnt/dev/sr0  udf,iso9660  users,noauto,exec,utf8  0  0
   ```
+
+
+### Installing the ARMui service
+
+Create a new service file
+```sudo nano /etc/systemd/system/armui.service ``` 
+
+Then put this in the file
+```
+[Unit]
+Description=Arm service
+## Added to force armui to wait for network
+After=network-online.target
+Wants=network-online.target
+[Service]
+Type=simple
+## Add your path to your logfiles if you want to enable logging
+## Remember to remove the # at the start of the line
+#StandardOutput=append:/PATH-TO-MY-LOGFILES/WebUI.log
+#StandardError=append:/PATH-TO-MY-LOGFILES/WebUI.log
+Restart=always
+RestartSec=3
+ExecStart=python3 /opt/arm/arm/runui.py
+[Install]
+WantedBy=multi-user.target
+```
+
+Now we can reload the rules and start the arm service with
+```
+sudo systemctl daemon-reload
+sudo systemctl enable armui
+sudo systemctl start armui
+```
 
 
 Setup is now complete! Reboot...
