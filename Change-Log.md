@@ -1,5 +1,8 @@
-## Current pre-release v2.3.2
+## Current pre-release v2.3.3
 
+ - Bugfix (abcde.config now correctly uses musicbrainz)
+
+## v2.3.2
  - Added prettytables for logging
  - Remove api/keys from the Config class string printout 
   - Security (HandBrake.py was still outputting all api key and secrets to log file. This has now been fixed)
