@@ -26,7 +26,7 @@ apt-get install build-essential pkg-config libc6-dev libssl-dev libexpat1-dev li
 
 ```
 
-**Set up repos and install dependencies**
+## Set up repos and install dependencies
 
 ```
 mkdir /makeMKV
@@ -67,7 +67,7 @@ apt install eject
 
 ```
 
-**Install and setup ARM**
+## Install and setup ARM
 
 ```
 cd /opt
@@ -93,7 +93,7 @@ mkdir /etc/arm/
 ln -s /opt/arm/arm.yaml /etc/arm/
 ```
 
-**Set up drives**
+## Set up drives
 
   Create mount point for each dvd drive.
   If you don't know the device name try running `dmesg | grep -i -E '\b(dvd|cd)\b'`.  The mountpoint needs to be /mnt/dev/<device name>.
@@ -113,7 +113,7 @@ ln -s /opt/arm/arm.yaml /etc/arm/
   echo -e "\n/dev/sr0  /mnt/dev/sr0  udf,iso9660  users,noauto,exec,utf8  0  0 \n" >> /etc/fstab
   ```
 
-**Installing the ARMui service**
+## Installing the ARMui service
 Create a new service file
 ```sudo nano /etc/systemd/system/armui.service ``` 
 
