@@ -5,6 +5,7 @@
  - Ubuntu Linux 20.04 or later
  - AMD Radeon Software for Linux version 19.20
  - Manually install the amf-amdgpu-pro package included with the AMD drivers
+ - Vulkan SDK
 
 If you have these you can continue...
 
