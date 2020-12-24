@@ -32,19 +32,19 @@ apt-get install build-essential pkg-config libc6-dev libssl-dev libexpat1-dev li
 mkdir /makeMKV
 cd /makeMKV
 
-wget https://www.makemkv.com/download/makemkv-bin-1.15.3.tar.gz
-wget https://www.makemkv.com/download/makemkv-oss-1.15.3.tar.gz
+wget https://www.makemkv.com/download/makemkv-bin-1.15.4.tar.gz
+wget https://www.makemkv.com/download/makemkv-oss-1.15.4.tar.gz
 
 echo -e "${RED}Extracting MakeMKV${NC}"
-tar xvzf makemkv-oss-1.15.3.tar.gz
-tar xvzf makemkv-bin-1.15.3.tar.gz
+tar xvzf makemkv-oss-1.15.4.tar.gz
+tar xvzf makemkv-bin-1.15.4.tar.gz
 
-cd makemkv-oss-1.15.3
+cd makemkv-oss-1.15.4
 ./configure
 make
 sudo make install
 
-cd ../makemkv-bin-1.15.3
+cd ../makemkv-bin-1.15.4
 make
 sudo make install
 apt install ffmpeg
