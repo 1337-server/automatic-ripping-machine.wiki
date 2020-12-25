@@ -1,6 +1,17 @@
-## Current pre-release v2.3.3
+## Current pre-release v2.3.4
+ - Travisci/flake8 code fixes
+ - github actions added
+ - Bugfix(small bugfix for datadiscs)
+ - Bugfix (old versions of yaml would cause Exceptions)
 
- - Bugfix (abcde.config now correctly uses musicbrainz)
+## v2.3.3
+
+ - A smaller more manageable update this time 
+ - Early changes for cleaner looking log output
+  - Security (HandBrake.py outputs the new prettytable format)
+  - Bugfix (Transcode limit is now respected) 
+  - Bugfix (Bluray disc with no titles will now be handled correctly and will not throw an exception )
+  - Bugfix (abcde.config now correctly uses musicbrainz)
 
 ## v2.3.2
  - Added prettytables for logging
