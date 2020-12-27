@@ -147,4 +147,21 @@ sudo systemctl start armui
 
 
 
-Setup is now complete! Reboot...
+Setup is almost complete! Reboot...
+
+### Setting up the database
+You will need to visit your http://WEBSERVER_IP:WEBSERVER_PORT/setup  
+							&#x26A0; &#x26A0; **!!!WARNING!!!** &#x26A0; &#x26A0;  					
+
+Visiting this page will delete your current database and create a new db file. You WILL lose jobs/tracks/etc from your database
+This will setup the new database, and ask you to make an admin account. Because of the changes to the armui its not possible to view/change/delete entries without logging in. 
+Due to these large number of changes to the database its not currently possible to upgrade without creating a new database, this may change later
+but for now you will lose all previous jobs/tracks/configs.
+
+Once it has delete the current database, it will redirect you to create an admin account. You must create an admin account to interact with the new ARMui
+
+Alternativly you can insert a disc or trigger it manually by running 
+```
+/usr/bin/python3 /opt/arm/arm/ripper/main.py -d sr0 | at now
+```
+in a terminal/ssh
