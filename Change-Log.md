@@ -1,8 +1,14 @@
-## Current pre-release v2.3.4
+## Current pre-release v2.4
+ - adding bypass for db.session.commit() error for movies (WIP only MakeMKV and part of handbrake is coded)
+ - Abandon job option added to main ARM ui page (for now this only sets job to failed no processes are cancelled)
+
+## v2.3.4
  - Travisci/flake8 code fixes
  - github actions added
  - Bugfix(small bugfix for datadiscs)
  - Bugfix (old versions of yaml would cause Exceptions)
+ - Bugfix (db connections are now closed properly for CD's)
+ - added bypass for music CD's erroring when trying to commit to the db at the same time
 
 ## v2.3.3
 
