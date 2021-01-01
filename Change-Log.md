@@ -1,6 +1,12 @@
 ## Current pre-release v2.4
  - adding bypass for db.session.commit() error for movies (WIP only MakeMKV and part of handbrake is coded)
  - Abandon job option added to main ARM ui page (for now this only sets job to failed no processes are cancelled)
+ - Typo fixes (ARM ui images has some typos these have been updated and corrected)
+ - ARM ui now shows CPU temps
+ - ARM ui now uses percentage bars to more clearly display storage and RAM usage 
+ - ARM ui now correclty deals with setup (it should now create all necessary folders and do so without errors) 
+ - Bugfix (ARM ui will not correctly display ram usage)
+ - Bugfix (ARM will no longer log failures when opening sdx or hdx devices)
 
 ## v2.3.4
  - Travisci/flake8 code fixes
