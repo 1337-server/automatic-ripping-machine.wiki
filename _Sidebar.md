@@ -21,6 +21,8 @@
 
    - [.abcde.conf](https://github.com/1337-server/automatic-ripping-machine/wiki/.abcde.conf)
 
+   - [Skins for ARM ui](https://github.com/1337-server/automatic-ripping-machine/wiki/ARM-ui-skins)
+
 **[Hardware Requirements ](https://github.com/1337-server/automatic-ripping-machine/wiki/hardware-requirements)**
 
    - [Adding Intel QSV Support](https://github.com/1337-server/automatic-ripping-machine/wiki/intel-qsv)
