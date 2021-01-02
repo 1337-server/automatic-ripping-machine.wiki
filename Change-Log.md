@@ -4,9 +4,13 @@
  - Typo fixes (ARM ui images has some typos these have been updated and corrected)
  - ARM ui now shows CPU temps
  - ARM ui now uses percentage bars to more clearly display storage and RAM usage 
- - ARM ui now correclty deals with setup (it should now create all necessary folders and do so without errors) 
+ - ARM ui now correctly deals with setup (it should now create all necessary folders and do so without errors) 
  - Bugfix (ARM ui will not correctly display ram usage)
  - Bugfix (ARM will no longer log failures when opening sdx or hdx devices)
+ - Bugfix (ARM will no longer crash when dealing with non utf-8 chars)
+ - Bugfix (ARM ui will no longer crash when trying to read logs with non utf-8 chars)
+ - Bugfix (ARM ui will now get the latest % of encode, this was buggy as it was getting the very first % it could find)
+ - Bugfix (database_updater() was setting incorrect values into the database)
 
 ## v2.3.4
  - Travisci/flake8 code fixes
