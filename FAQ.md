@@ -17,6 +17,14 @@ When a disc is inserted, udev rules should launch a script (scripts/arm_wrapper.
 	
     `sudo -u arm /usr/bin/python3 /opt/arm/arm/ripper/main.py -d sr0`
 
+## ARM wont eject the DVD disc until it finishes transcoding
+
+To enable stacking of DVD's there are a couple of settings that must be changed
+ - `RIPMETHOD: "mkv"` and `MAINFEATURE: false`
+ - Rip method being set to mkv tells arm to use MakeMKV to pull the contents to disk(the raw folder), by default arm will try to transcode straight from the disc
+ - Main feature being turned off tells arm that it wants everthing from the disc and not just the main feature.
+
+The reason these aren't enabled by default is that Rip method being set to mkv can cause issues with blurays
 
 ## I cant get Intel QuickSync to work
 
