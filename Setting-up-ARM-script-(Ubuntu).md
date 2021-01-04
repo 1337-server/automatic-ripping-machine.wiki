@@ -6,7 +6,7 @@ This is **not recommended** for first time installs. This was only really intend
 ## For the attended install use:
  ```
  sudo apt install wget
- wget https://raw.githubusercontent.com/1337-server/automatic-ripping-machine/2.2_dev/scripts/ubuntu-20.04-install.sh 
+ wget https://raw.githubusercontent.com/1337-server/automatic-ripping-machine/v2.4_dev/scripts/ubuntu-20.04-install.sh 
  sudo chmod +x ubuntu-20.04-install.sh 
  sudo ./ubuntu-20.04-install.sh 
  ```
@@ -18,7 +18,7 @@ This is **not recommended** for first time installs. This was only really intend
 
   ```
  sudo  apt -qqy install wget
- wget https://raw.githubusercontent.com/1337-server/automatic-ripping-machine/2.2_dev/scripts/ubuntu-arm-quiet.sh
+ wget https://raw.githubusercontent.com/1337-server/automatic-ripping-machine/v2.4_dev/scripts/ubuntu-arm-quiet.sh
  sudo chmod +x ubuntu-arm-quiet.sh
  sudo ./ubuntu-arm-quiet.sh
  ```
