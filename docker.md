@@ -13,6 +13,7 @@ You will need to fix permissions of the files
    chmod +x arm/scripts/docker_build.sh
    chmod +x arm/scripts/docker-entrypoint.sh
    chmod +x arm/scripts/docker_arm_wrapper.sh
+   chmod +x arm/arm/ripper/main.py
    ```
 
 You can then start building the image
