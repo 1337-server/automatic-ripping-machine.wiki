@@ -15,6 +15,10 @@ You will need to fix permissions of the files
    chmod +x arm/scripts/docker_arm_wrapper.sh
    chmod +x arm/arm/ripper/main.py
    ```
+   We then need to make sure we have write permissions on the apprise and arm.yaml
+   ```
+   chmod -R 777 arm/docs
+   ```
 
 You can then start building the image
 
