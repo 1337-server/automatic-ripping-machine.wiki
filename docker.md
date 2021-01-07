@@ -23,7 +23,7 @@ You will need to fix permissions of the files
 You can then start building the image
 
    ```
-   arm/scripts/docker_build.sh
+   arm/setup/docker-setup.sh
    ```
 
 Once the image completes successfully, you can then run/add the container with the docker run command or via a gui like portainer
