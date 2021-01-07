@@ -23,6 +23,7 @@ You will need to fix permissions of the files
 You can then start building the image
 
    ```
+   chmod +x arm/setup/docker-setup.sh
    arm/setup/docker-setup.sh
    ```
 
