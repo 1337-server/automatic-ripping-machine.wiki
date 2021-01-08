@@ -28,6 +28,25 @@ You can then start building the image
    ```
 
 Once the image completes successfully, you can then run/add the container with the docker run command or via a gui like portainer
-Remeber to allow -p 8080 inside the container to something outside.
+Remember to allow -p 8080 inside the container to something outside.
 
+You will also need to run to setup the udev rules. 
+   ```
+    setup/docker-setup.sh
+   ```
+This will trigger on the host machine loading a disc. Udev will then trigger `/opt/arm/scripts/docker_arm_wrapper.sh sr0` which will then either try to start the arm container or create one from a build that has already been made.
+
+## You can also run a docker manually with the docker run command e.g.
+```
+  docker run -d \
+    --device="/dev/sr0:/dev/sr0" \
+    -p "8080:8080" \
+    -e UID="1000" -e GID="1000" \
+    -v "/home/arm:/home/arm" \
+    --cap-add SYS_ADMIN \
+    --security-opt apparmor:unconfined \
+    --restart "always" \
+    --name "arm-container-name" \
+    arm-combined:latest
+```
 This was possible thanks to the work of [Deekue Repo](https://github.com/deekue/automatic-ripping-machine)
