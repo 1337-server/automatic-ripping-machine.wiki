@@ -46,7 +46,12 @@ This will trigger on the host machine loading a disc. Udev will then trigger `/o
     --cap-add SYS_ADMIN \
     --security-opt apparmor:unconfined \
     --restart "always" \
-    --name "arm-container-name" \
+    --name "arm-rippers" \
     arm-combined:latest
 ```
 This was possible thanks to the work of [Deekue's Repo](https://github.com/deekue/automatic-ripping-machine)
+
+
+### As a small note
+
+For me personally i had to add the `--privileged` flag to my container for it to fully work, However im very new to docker there may be a better work around to get it to work. But this is how i got it working.
