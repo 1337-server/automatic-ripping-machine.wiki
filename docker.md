@@ -49,4 +49,4 @@ This will trigger on the host machine loading a disc. Udev will then trigger `/o
     --name "arm-container-name" \
     arm-combined:latest
 ```
-This was possible thanks to the work of [Deekue Repo](https://github.com/deekue/automatic-ripping-machine)
+This was possible thanks to the work of [Deekue's Repo](https://github.com/deekue/automatic-ripping-machine)
