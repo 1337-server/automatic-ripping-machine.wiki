@@ -23,8 +23,8 @@ You will need to fix permissions of the files
 You can then start building the image
 
    ```
-   chmod +x arm/setup/docker-setup.sh
-   arm/setup/docker-setup.sh
+   chmod +x arm/scripts/docker_build.sh
+   arm/scripts/docker_build.sh
    ```
 
 Once the image completes successfully, you can then run/add the container with the docker run command or via a gui like portainer
@@ -49,8 +49,17 @@ This will trigger on the host machine loading a disc. Udev will then trigger `/o
     --name "arm-rippers" \
     arm-combined:latest
 ```
-This was possible thanks to the work of [Deekue's Repo](https://github.com/deekue/automatic-ripping-machine)
+You can check if your udev rules are working  via linux logs 
 
+`tail -f /var/log/syslog | grep ARM`
+
+This should show when you insert a disc
+```
+xxx ARM: container 'arm-rippers' status: "Up 24 seconds"
+xxx ARM: Starting rip
+```
+
+## This was possible thanks to the work of [Deekue's Repo](https://github.com/deekue/automatic-ripping-machine)
 
 ### As a small note
 
