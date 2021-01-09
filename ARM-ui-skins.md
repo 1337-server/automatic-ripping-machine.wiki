@@ -9,7 +9,7 @@ The process for updating the Skin/Theme is pretty simple
    - Download its bootstrap.min.css file
    - Place the file inside (arm install path)/arm/ui/static/css
    - You should overwrite the previous file
-   - Clear your browser cache (Shift + F5 on some browsers)
+   - Clear your browser cache (Shift + F5 on some browsers CTRL + F5 on others)
    - Thats it!
 
 
