@@ -1,5 +1,6 @@
-## Setting up ARM in a docker
+# Setting up ARM in a docker
 
+## Building an ARM docker image
 This requires you to build and image from source. To do this You must already have docker installed
 
 You will need to clone the docker branch to your server/computer
@@ -36,7 +37,7 @@ You will also need to run to setup the udev rules.
    ```
 This will trigger on the host machine loading a disc. Udev will then trigger `/opt/arm/scripts/docker_arm_wrapper.sh sr0` which will then either try to start the arm container or create one from a build that has already been made.
 
-## You can also run a docker manually with the docker run command e.g.
+### You can also run a docker manually with the docker run command e.g.
 ```
   docker run -d \
     --device="/dev/sr0:/dev/sr0" \
@@ -49,7 +50,37 @@ This will trigger on the host machine loading a disc. Udev will then trigger `/o
     --name "arm-rippers" \
     arm-combined:latest
 ```
-You can check if your udev rules are working  via linux logs 
+
+## Pulling a prebuilt docker image
+
+A pre-built image has been added to docker hub.
+
+You will still need to setup a dev rule on the host machine that triggers the docker to run a command to start the rip.
+ - On the **host machine** Copy [udev rule](https://github.com/1337-server/automatic-ripping-machine/blob/docker/setup/docker-arm.rules) to /etc/udev/rules.d/docker-arm.rules
+ - On the **host machine**  Make sure [/opt/arm/scripts/docker_arm_wrapper.sh ](https://github.com/1337-server/automatic-ripping-machine/blob/docker/scripts/docker_arm_wrapper.sh) exists in this path.
+
+Now create the container with.
+ ```
+ docker run -d \
+    -p "8080:8080" \
+    -e UID="1000" -e GID="1000" \
+    -v "/home/arm:/home/arm" \
+    --device="/dev/sr0:/dev/sr0" \
+    --privileged \
+    --restart "always" \
+    --name "arm-rippers" \
+    1337server/automatic-ripping-machine:latest
+```
+ARM should now be fully setup, and ripping should start when a disc is inserted.
+
+
+
+# Troubleshooting
+
+For me personally i had to add the `--privileged` flag to my container for it to fully work, However im very new to docker there may be a better work around to get it to work. But this is how i got it working.
+
+
+You can check if your udev rules are working on the host machine via linux logs 
 
 `tail -f /var/log/syslog | grep ARM`
 
@@ -58,9 +89,6 @@ This should show when you insert a disc
 xxx ARM: container 'arm-rippers' status: "Up 24 seconds"
 xxx ARM: Starting rip
 ```
+If it doesnt you udev isnt setup on the host machine.
 
 ## This was possible thanks to the work of [Deekue's Repo](https://github.com/deekue/automatic-ripping-machine)
-
-### As a small note
-
-For me personally i had to add the `--privileged` flag to my container for it to fully work, However im very new to docker there may be a better work around to get it to work. But this is how i got it working.
