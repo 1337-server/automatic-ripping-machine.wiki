@@ -49,6 +49,11 @@ Once you have verified everything installed correctly and the `qsv_264` or `qsv_
 
 There are 2 supported profiles for Intel QSV they are `H.265 QSV 1080p` OR `H.265 QSV 2160p 4K`
 
+You will also need to add the arm user to the video & render groups so that arm can access the QSV encoder
+```
+sudo usermod -a -G video arm 
+sudo usermod -a -G render arm
+```
 ## HandBrake Official Documentation 
 For more detailed information you can read through the official HandBrake documentation [HandBrake Building for linux](https://handbrake.fr/docs/en/1.3.0/developer/build-linux.html)
 
