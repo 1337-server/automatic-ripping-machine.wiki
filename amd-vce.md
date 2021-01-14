@@ -75,6 +75,13 @@ HandBrake has exited.
 
 Once you see your encoder is installed correctly you can now set `H.264 VCE 1080p` as your profile in your arm.yaml config and it will use hardware encoding to speed things up.
 
+
+You will also need to add the arm user to the video & render groups so that arm can access the VCE encoder
+```
+sudo usermod -a -G video arm 
+sudo usermod -a -G render arm
+```
+
 ## If you want to use the original HandBrake repo
 
 This means you need pull the repo and manually edit [libhb/handbrake/preset_builtin.h](https://github.com/HandBrake/HandBrake/blob/master/libhb/handbrake/preset_builtin.h)
