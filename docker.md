@@ -53,7 +53,7 @@ This will trigger on the host machine loading a disc. Udev will then trigger `/o
 
 ## Pulling a prebuilt docker image
 
-A pre-built image has been added to docker hub.
+A pre-built image has been added to docker hub [HERE](https://hub.docker.com/r/1337server/automatic-ripping-machine).
 
 You will still need to setup a dev rule on the host machine that triggers the docker to run a command to start the rip.
  - On the **host machine** Copy [udev rule](https://github.com/1337-server/automatic-ripping-machine/blob/docker/setup/docker-arm.rules) to /etc/udev/rules.d/docker-arm.rules
