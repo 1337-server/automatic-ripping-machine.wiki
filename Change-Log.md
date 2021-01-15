@@ -1,9 +1,10 @@
 ## Current pre-release v2.4.6
  - Updated jquery tablesorter, old version was vulnerable to XSS 
  - Removed all unused versions of CSS 
- - Smalls validation checks when searching the database page.
+ - Smalls validation checks when searching the database page. (searching now requires min 3 chars)
  - Small changes to index.html (home for arm ui) to warn before abandoning jobs
  - Jquery ui now fully removed. Now uses only bootstrap for theming
+ - ARM ui database no longer needs logfiles in url (potentially dangerous), it checks the database instead for the logfile matching the job.
 
 ## v2.3.4 - v2.4.5
  - Adding bypass for db.session.commit() error for movies (WIP only MakeMKV and part of handbrake is coded)
