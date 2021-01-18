@@ -14,6 +14,8 @@
    - [Ubuntu 20.04 (install script)](https://github.com/1337-server/automatic-ripping-machine/wiki/Setting-up-ARM-script-(Ubuntu))
 
    - [ARM Docker](https://github.com/1337-server/automatic-ripping-machine/wiki/docker)
+  
+   - [Upgrading from old versions](https://github.com/1337-server/automatic-ripping-machine/wiki/upgrading)
 
 **[Configuration](https://github.com/1337-server/automatic-ripping-machine/wiki/Configuring-ARM)**
 
