@@ -1,4 +1,14 @@
-## Current pre-release v2.4.6
+
+
+## Current pre-release v2.5.0
+  - Only one large item for this version.
+
+    Now added the possibility for users to use [TMDB](https://developers.themoviedb.org/3/getting-started/introduction) as their metadata provider, this only works for movies at the moment. 
+    In time this will have the same functionality as OMDB (movies and tv shows)
+    The idea driving this is that users should be able to choose their metadata provider.
+    I also think this is safer route in the long term, its better to have multiple options than only focus on one provider.
+
+## v2.4.6
  - Updated jquery tablesorter, old version was vulnerable to XSS 
  - Removed all unused versions of CSS 
  - Smalls validation checks when searching the database page. (searching now requires min 3 chars)
@@ -56,9 +66,9 @@
  - Added Apprise notifications
   - Added more to the Basic web framework (flask_login)
     - Added login/admin account
-    - Added dynamic websever ip to notifications
+    - Added dynamic webserver ip to notifications
     - Allow Deleting entries from the db (also warning for both the page and every delete)
-    - Added music CD covers (provied by musicbrainz & coverartarchive.org)
+    - Added music CD covers (provided by musicbrainz & coverartarchive.org)
     - Added CPU/RAM info on index page
     - Added some clearer display for the listlogs page 
     - Bugfix (Mainfeature now works when updating in the ui) 
@@ -70,10 +80,10 @@
   - Added user table to the sqlite db
   - Added Debian Installer Script
   - Added Ubuntu Installer Script
-  - Added Auto Identfy of music CD's
+  - Added Auto Identify of music CD's
   - Made changes to the setup logging to allow music CD's to use the their artist name and album name as the log file 
-  - Added abcde config file overide (This lets you give a custom config file to abcde from anywhere)
-  - Added log cleaner function to strip out secret keys (This isnt complete yet)
+  - Added abcde config file override (This lets you give a custom config file to abcde from anywhere)
+  - Added log cleaner function to strip out secret keys (This isn't complete yet)
   - Bugfix (datadiscs with no label no longer fail) 
   - Bugfix (NONE_(timestamp).log will no longer be generated ) 
 
@@ -89,19 +99,19 @@
  - Fixed error when deleting non-existent raw files
  - Fixed file extension config parameter not being honored when RIPMETHOD='mkv'
  - Fixed media not being moved when skip_transcode=True
- - Added logic for when skip_trancode=True to make it consistant with standard processing
+ - Added logic for when skip_trancode=True to make it consistent with standard processing
  - Removed systemd and reimplemented arm_wrapper.sh (see Readme for upgrade instructions)
 
 ## v2.0.0
  - Rewritten completely in Python
  - Run as non-root
- - Seperate HandBrake arguments and profiles for DVD's and Bluray's
+ - Separate HandBrake arguments and profiles for DVD's and Bluray's
  - Set video type or automatically identify
  - Better logging
 -  Auto download latest keys_hashed.txt and KEYDB.cfg
 
 ## v1.3.0
- - Get Title for DVD and Blu-Rays so that media servesr can identify them easily.
+ - Get Title for DVD and Blu-Rays so that media servers can identify them easily.
  - Determine if video is Movie or TV-Show from OMDB API query so that different actions can be taken (TV shows usually require manual episode identification)
  - Option for MakeMKV to rip using backup method.
  - Option to rip only main feature if so desired.
