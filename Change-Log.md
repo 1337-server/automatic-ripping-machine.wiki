@@ -7,7 +7,10 @@
     In time this will have the same functionality as OMDB (movies and tv shows)
     The idea driving this is that users should be able to choose their metadata provider.
     I also think this is safer route in the long term, its better to have multiple options than only focus on one provider.
-
+    
+    - Added method to let users send/submit their correctly identified movies to a new crc64 API (an api key required)
+    - Added check for crc64 from remote database
+    
 ## v2.4.6
  - Updated jquery tablesorter, old version was vulnerable to XSS 
  - Removed all unused versions of CSS 
