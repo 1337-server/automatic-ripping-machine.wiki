@@ -12,3 +12,7 @@ Ansible Role:
 Dockers:
 
 - https://github.com/deekue/automatic-ripping-machine/tree/docker
+
+Linux Distros:
+
+- User submited install instructions for [Drauger OS](https://www.reddit.com/r/homelab/comments/ljxfkj/noob_friendly_installing_and_setting_up_automatic/?utm_source=share&utm_medium=web2x&context=3) (Reddit)
