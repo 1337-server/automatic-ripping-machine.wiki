@@ -44,7 +44,7 @@ This will trigger on the host machine loading a disc. Udev will then trigger `/o
     -p "8080:8080" \
     -e UID="1000" -e GID="1000" \
     -v "/home/arm:/home/arm" \
-    -v "/home/arm/music:/home/arm/music" \
+    -v "/home/arm/Music:/home/arm/Music" \
     -v "/home/arm/config:/home/arm/config" \
     -v "/home/arm/logs:/home/arm/logs" \
     -v "/home/arm/media:/home/arm/media" \
@@ -69,7 +69,7 @@ Now create the container with.
     -p "8080:8080" \
     -e UID="1000" -e GID="1000" \
     -v "/home/arm:/home/arm" \
-    -v "/home/arm/music:/home/arm/music" \
+    -v "/home/arm/Music:/home/arm/Music" \
     -v "/home/arm/config:/home/arm/config" \
     -v "/home/arm/logs:/home/arm/logs" \
     -v "/home/arm/media:/home/arm/media" \
