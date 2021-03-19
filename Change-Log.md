@@ -1,6 +1,12 @@
-
-
-## Current pre-release v2.5.0
+## Current pre-release v2.5.2
+   - Improved ajax requests for jobs on front page
+   - Abandon job now kills the PID (no files are removed)
+   - Added chown to ARMui (Fix permissions button)
+   - Bypass for forgotten password (WIP)
+   - Bugfix (arm_wrapper.sh was not executable)
+   - Bugfix (AttributeError when getting failed/successful jobs)
+   - Bugfix (sometimes there is no date in a release from mb)
+## v2.5.0
   - Only one large item for this version.
 
     Now added the possibility for users to use [TMDB](https://developers.themoviedb.org/3/getting-started/introduction) as their metadata provider, this only works for movies at the moment. 
@@ -9,8 +15,8 @@
     I also think this is safer route in the long term, its better to have multiple options than only focus on one provider.
     
     - Added method to let users send/submit their correctly identified movies to a new crc64 API (an api key required)
-    - Added check for crc64 from remote database
-    
+    - Added check for crc64 from remote database 
+
 ## v2.4.6
  - Updated jquery tablesorter, old version was vulnerable to XSS 
  - Removed all unused versions of CSS 
