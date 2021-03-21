@@ -123,5 +123,6 @@ If it doesnt you udev isnt setup on the host machine.
 ## Docker is adding jobs but no files are created
 Check the docker to make sure both the UID and GID match to a user outside of the container, and the user has write permissions to the media directory.
 
+You may need to chmod your `RAW_PATH,TRANSCODE_PATH, COMPLETED_PATH` directorys outside of the container. **DO NOT try to change these paths in the arm.yaml** Instead change the containers volume paths.
 
 ## This was possible thanks to the work of [Deekue's Repo](https://github.com/deekue/automatic-ripping-machine)
