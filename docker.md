@@ -28,8 +28,7 @@ You can then start building the image
    arm/scripts/docker_build.sh
    ```
 
-Once the image completes successfully, you can then run/add the container with the docker run command or via a gui like portainer
-Remember to allow -p 8080 inside the container to something outside.
+Once the image completes successfully, you can then run/add the container with the docker run command or via a gui like Portainer.
 
 You will also need to run to setup the udev rules. 
    ```
