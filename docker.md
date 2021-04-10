@@ -54,7 +54,10 @@ This will trigger on the host machine loading a disc. Udev will then trigger `/o
     --name "arm-rippers" \
     arm-combined:latest
 ```
-**The UID and GID must exist outside the container and have access to the cdrom group.**
+The final step is to install lsscsi on the host machine.
+`sudo apt install lsscsi`
+
+**The UID (1000) and GID (1000) must exist outside the container and have access to the cdrom group. You can change this, but there must be an arm user on the host machine matching the UID and GID you have in your docker run command.**
 
 ## Pulling a prebuilt docker image
 
@@ -80,7 +83,8 @@ Now create the container with.
     --name "arm-rippers" \
     1337server/automatic-ripping-machine:latest
 ```
-**The UID and GID must exist outside the container and have access to the cdrom group.**
+
+**The UID (1000) and GID (1000) must exist outside the container and have access to the cdrom group. You can change this, but there must be an arm user on the host machine matching the UID and GID you have in your docker run command.**
 
 ### Set up drives
 
@@ -97,6 +101,9 @@ Now create the container with.
   ```
   /dev/sr0  /mnt/dev/sr0  udf,iso9660  users,noauto,exec,utf8  0  0
   ```
+
+The final step is to install lsscsi on the host machine.
+`sudo apt install lsscsi`
 
 ARM should now be fully setup, and ripping should start when a disc is inserted.
 
