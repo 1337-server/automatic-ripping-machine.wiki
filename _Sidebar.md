@@ -13,7 +13,12 @@
 
    - [Ubuntu 20.04 (install script)](https://github.com/1337-server/automatic-ripping-machine/wiki/Setting-up-ARM-script-(Ubuntu))
 
-   - [ARM Docker](https://github.com/1337-server/automatic-ripping-machine/wiki/docker)
+   - **Docker**
+
+       - [Pull prebuilt image](https://github.com/1337-server/automatic-ripping-machine/wiki/docker)
+
+       - [Build from Dockerfile](https://github.com/1337-server/automatic-ripping-machine/wiki/Building-ARM-docker-image-from-source)
+
   
    - [Upgrading from old versions](https://github.com/1337-server/automatic-ripping-machine/wiki/upgrading)
 
