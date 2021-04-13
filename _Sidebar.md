@@ -44,8 +44,7 @@
 
    - [FAQ](https://github.com/1337-server/automatic-ripping-machine/wiki/FAQ)
    - [General Troubleshooting](https://github.com/1337-server/automatic-ripping-machine/wiki/General-Troubleshooting)
-
-
+   - [Docker Troubleshooting](https://github.com/1337-server/automatic-ripping-machine/wiki/Docker-Troubleshooting)
 
 **Opening an issue**
 
