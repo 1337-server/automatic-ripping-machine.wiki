@@ -44,6 +44,9 @@ Now create the container with.
 The final step is to install lsscsi on the host machine.
 `sudo apt install lsscsi`
 
+You will then need to visit `http://WEBSERVER_IP:PORT/setup`
+This will create the db file and folders, it will also ask you to create an admin account and password. You must create an admin account! ARM wont let you view rips, or settings without an admin account.
+
 ARM should now be fully setup, and ripping should start when a disc is inserted.
 
 
