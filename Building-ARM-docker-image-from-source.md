@@ -73,23 +73,7 @@ The default file will be copied into your /home/arm directory (it is a hidden fi
 
 ARM should now be fully setup, and ripping should start when a disc is inserted.
 
-Troubleshooting
-Nothing happens when I insert a disc
-
-For me personally, I had to add the --privileged flag to my container for it to fully work, However I'm very new to docker there may be a better work around to get it to work. But this is how I got it working.
-
-You can check if your udev rules are working on the host machine via linux logs
-
-`tail -f /var/log/syslog | grep ARM`
-
-This should show when you insert a disc
-
-xxx ARM: container 'arm-rippers' status: "Up 24 seconds"
-xxx ARM: Starting rip
-
-If it doesn't, it's likely that your udev isn't setup on the host machine.
-Docker is adding jobs but no files are created
-
-Check the docker to make sure both the UID and GID match to a user outside of the container, and the user has write permissions to the media directory. You may need to chmod your media/music directories outside of the container.
+### Troubleshooting
+Please see the [docker troubleshooting page](https://github.com/1337-server/automatic-ripping-machine/wiki/Docker-Troubleshooting)
 
 ### This docker is possible thanks to [deekue's repo](https://github.com/deekue/automatic-ripping-machine)
