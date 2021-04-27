@@ -1,4 +1,7 @@
 ## Building an ARM Docker Image  
+
+### **This is not compatible with the snap version of docker!**
+
 This requires you to build an image from source. 
 
 ### Pre-requisites
