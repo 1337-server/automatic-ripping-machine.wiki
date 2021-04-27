@@ -1,5 +1,7 @@
 ## Pulling a prebuilt docker image
 
+### **This is not compatible with the snap version of docker!**
+
 A pre-built image has been added to docker hub [HERE](https://hub.docker.com/r/1337server/automatic-ripping-machine).
 
 You will still need to setup a dev rule on the host machine that triggers the docker to run a command to start the rip.
@@ -48,6 +50,5 @@ You will then need to visit `http://WEBSERVER_IP:PORT/setup`
 This will create the db file and folders, it will also ask you to create an admin account and password. You must create an admin account! ARM wont let you view rips, or settings without an admin account.
 
 ARM should now be fully setup, and ripping should start when a disc is inserted.
-
 
 ## This was possible thanks to the work of [Deekue's Repo](https://github.com/deekue/automatic-ripping-machine)
