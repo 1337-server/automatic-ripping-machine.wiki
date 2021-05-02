@@ -36,8 +36,11 @@ chmod +x arm/scripts/docker_build.sh
 
 ### Setup the udev rules 
 Save a copy of this [udev rule](https://github.com/1337-server/automatic-ripping-machine/blob/docker/setup/docker-arm.rules) into /etc/udev/rules.d
+
 `cd /etc/udev/rules.d`
-`sudo wget https://github.com/1337-server/automatic-ripping-machine/blob/docker/setup/docker-arm.rules
+
+`sudo wget https://github.com/1337-server/automatic-ripping-machine/blob/docker/setup/docker-arm.rules`
+
 Force a reload of udevadm control  
 `sudo udevadm control --reload`
 
