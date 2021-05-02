@@ -53,7 +53,8 @@
 **Contributing to ARM**
    
    - [Contribute](http://github.com/1337-server/automatic-ripping-machine/wiki/Contribute)
-
+   - [Docker Dev guide](http://github.com/1337-server/automatic-ripping-machine/wiki/Docker-Dev-quickstart)
+   - [Dev guide](http://github.com/1337-server/automatic-ripping-machine/wiki/Dev-quickstart)
 
 **More Info**
    - [Related Projects and HowTos](https://github.com/1337-server/automatic-ripping-machine/wiki/related-howtos)
