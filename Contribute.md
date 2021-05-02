@@ -11,7 +11,7 @@ be able to see the exact call out to each program.
 When submitting a bug, enhancement, or feature request please indicate if you are able/willing to make the changes yourself in a pull request.
 
 ## Pull Requests
-Please submit pull request for bug fixes against the v2_fixes branch and features against the v2.x_dev branch.
+Please submit pull request for bug fixes/features against the v2_devel branch if using a normal install or the docker branch if using docker.
 
 To make a pull request fork this project into your own github repository and after making changes create a PR.  Read https://help.github.com/articles/creating-a-pull-request/
 
@@ -24,7 +24,7 @@ Update the README file in your PR if your changes require them.
 After submitting your PR check that the Travis CI build passes, if it doesn't you can fix those issues with additional commits.
 
 ## Hardware/OS Documentation
-The installation guide is for Ubuntu18.04 and the devs run it in VMware, however, many are running ARM in different environments.  If you have successfully set ARM up in a different environment and would like to assist others, please submit a howto to the [wiki](https://github.com/automatic-ripping-machine/automatic-ripping-machine/wiki).   
+The installation guide is for Ubuntu20.04/Debian Buster/OMVault(debian) and the devs run it in VMware, however, many are running ARM in different environments.  If you have successfully set ARM up in a different environment and would like to assist others, please submit a howto to the [wiki](https://github.com/1337-server/automatic-ripping-machine/wiki).   
 
 ## Testing, Quality, etc.
 If you are interested in helping out with testing, quality, etc. please let us know.
