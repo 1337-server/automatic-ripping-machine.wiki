@@ -17,6 +17,16 @@ When a disc is inserted, udev rules should launch a script (scripts/arm_wrapper.
 	
     `sudo -u arm /usr/bin/python3 /opt/arm/arm/ripper/main.py -d sr0`
 
+- Check that  the arm_wrapper.sh is executable
+  try running `tail -f /var/log/syslog` before you insert a disc, then watch for
+
+  `sr0: Process '/opt/arm/scripts/arm_wrapper.sh sr0' failed with exit code 1`
+
+  If you see this in your logs it can mean arm_wrapper.sh isn't executable, you can fix this by running
+   
+  `sudo chmod +x /opt/arm/scripts/arm_wrapper.sh`
+
+
 ## ARM wont eject the DVD disc until it finishes transcoding
 
 To enable stacking of DVD's there are a couple of settings that must be changed
