@@ -15,11 +15,11 @@ Currently no distros enable AMD VCE by default in their packages of HandBrake/CL
 ## Ubuntu 20.04
 I have made a script that will Install all the requirements for Intel QSV & enable AMD VCE from the HandBrake build.
 **This is only tested on Ubuntu 20.04**
-You can either follow along the [commands](https://github.com/1337-server/automatic-ripping-machine/blob/v2.2_dev_ubuntu/scripts/ubuntu-quicksync.sh) or you can run:
+You can either follow along the [commands](https://github.com/1337-server/automatic-ripping-machine/blob/v2_devel/scripts/ubuntu-quicksync.sh) or you can run:
 
  ```
  sudo apt install wget
- wget https://github.com/1337-server/automatic-ripping-machine/blob/v2.2_dev_ubuntu/scripts/ubuntu-quicksync.sh 
+ wget https://github.com/1337-server/automatic-ripping-machine/blob/v2_devel/scripts/ubuntu-quicksync.sh 
  sudo chmod +x ubuntu-quicksync.sh
  sudo ./ubuntu-quicksync.sh
  ```
