@@ -31,9 +31,9 @@ apt-get install build-essential pkg-config libc6-dev libssl-dev libexpat1-dev li
 ```
 mkdir /makeMKV
 cd /makeMKV
-
-wget https://www.makemkv.com/download/old/makemkv-bin-1.16.3.tar.gz
-wget https://www.makemkv.com/download/old/makemkv-oss-1.16.3.tar.gz
+# see https://forum.makemkv.com/forum/viewtopic.php?f=3&t=224 for latest version number replace 1.16.3 with latest version
+wget https://www.makemkv.com/download/makemkv-bin-1.16.3.tar.gz
+wget https://www.makemkv.com/download/makemkv-oss-1.16.3.tar.gz
 
 echo -e "${RED}Extracting MakeMKV${NC}"
 tar xvzf makemkv-oss-1.16.3.tar.gz
