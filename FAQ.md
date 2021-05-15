@@ -26,6 +26,18 @@ When a disc is inserted, udev rules should launch a script (scripts/arm_wrapper.
    
   `sudo chmod +x /opt/arm/scripts/arm_wrapper.sh`
 
+- Lastly is to check the output of `tail -f /var/log/syslog`
+  ARM may be starting, erroring out and then sending an email before it exits. Check the arm user email for any status messages. You can use the command line 'mail' command to read these. Its rudimentary but it will give any error messages stopping ARM from running.
+
+## Is there a way to disable HandBrake encoding, I just want to rip the whole feature leaving it a .mkv file.
+
+You can either edit the arm.yaml manually with: `sudo nano /opt/arm/arm.yaml` or you can use the ARM settings page to update
+
+`SKIP_TRANSCODE: false`
+
+Change false to true
+
+`Save the changes to arm.yaml (Ctr + S  then Ctr + x) or pressing submit on the ARM settings page
 
 ## ARM wont eject the DVD disc until it finishes transcoding
 
@@ -67,7 +79,7 @@ The reason these aren't enabled by default is that Rip method being set to mkv c
   vce_h264
   vce_h265
   ```
- If none of these are showing, you need to install the amdgpu-pro drivers  & amf-amdgpu-pro package. You will also need to install the Vulkan SDK. 
+ If none of these are showing, you need to install the amdgpu-pro drivers & amf-amdgpu-pro package. You will also need to install the Vulkan SDK. 
 
 - If they are showing are you using the correct profile ? For VCE there is only 1 built in profiles you can use 
   - `H.264 VCE 1080p`
@@ -78,7 +90,7 @@ The reason these aren't enabled by default is that Rip method being set to mkv c
 
 
 ## I cant get NVIDIA NVENC to work
- - I have no idea, and i cant test
+ - I have no idea, and i can't test.
 
 ## Other problems
 - Check ARM log files 
