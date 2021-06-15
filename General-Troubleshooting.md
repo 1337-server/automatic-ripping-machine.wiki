@@ -39,4 +39,25 @@ If you need any help feel free to open an issue.  Please see the wiki about post
 
   - This gives a lot more information to help track down any problems.
 
+## Email notifications
+
+A lot of random problems are found in the sysmail, email alerting is a most effective method for debugging and monitoring.
+
+I recommend you install postfix from here:http://mhawthorne.net/posts/2011-postfix-configuring-gmail-as-relay/
+
+Then configure /etc/aliases e.g.:
+
+```	
+root: my_email@gmail.com
+arm: my_email@gmail.com
+userAccount: my_email@gmail.com
+```
+
+Run below to pick up the aliases
+
+```
+sudo newaliases
+```
+
+
 ### If you think you have experienced a new bug please open an issue.
