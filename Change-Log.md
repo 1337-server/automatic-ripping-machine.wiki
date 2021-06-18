@@ -1,4 +1,5 @@
 ## Current pre-release v2.5.3
+   - Added Pagination to database and history pages
    - Updated database page to remove old card format
    - Added support for Android and IOS allowing better display on mobile devices
    - Refactored a lot to make things easier to read, large changes to main.py, utils.py, etc
