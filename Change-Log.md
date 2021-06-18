@@ -1,4 +1,16 @@
-## Current pre-release v2.5.2
+## Current pre-release v2.5.3
+   - Updated database page to remove old card format
+   - Added support for Android and IOS allowing better display on mobile devices
+   - Refactored a lot to make things easier to read, large changes to main.py, utils.py, etc
+   - DEBUG mode is now the default in the v2_devel branch
+   - Re-added ubuntu-quicksync.sh to allow quick install of HW acceleration support
+   - Added Update admin password option
+   - Bugfix (CD's not ripping)
+   - Bugfix (changeparams not showing correct information)
+   - Bugfix (arm_wrapper.sh was not executable)
+   - Bugfix (remove TMDB_API_KEY and ARM_API_KEY from logging)
+
+## v2.5.2
    - Improved ajax requests for jobs on front page
    - Abandon job now kills the PID (no files are removed)
    - Added chown to ARMui (Fix permissions button)
@@ -6,6 +18,7 @@
    - Bugfix (arm_wrapper.sh was not executable)
    - Bugfix (AttributeError when getting failed/successful jobs)
    - Bugfix (sometimes there is no date in a release from mb)
+
 ## v2.5.0
   - Only one large item for this version.
 
