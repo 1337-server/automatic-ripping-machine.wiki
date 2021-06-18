@@ -48,7 +48,7 @@
 
 **Opening an issue**
 
-   - [Open An Issue Format](https://github.com/1337-server/automatic-ripping-machine/wiki/open-issue-formatting)
+   - [Open An Issue](https://github.com/1337-server/automatic-ripping-machine/issues/new/choose)
 
 **Contributing to ARM**
    
