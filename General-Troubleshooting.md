@@ -12,11 +12,14 @@ When a disc is inserted, udev rules should launch a script (scripts/arm_wrapper.
   ```
   sudo udevadm control --reload-rules 
   ```
-- Make sure the user arm has write permission to the location you have set in your arm.yaml
+- Make sure the user arm has write permission to the locations you have set in your arm.yaml
     You can test these permission by inserting a disc and running (remember to replace sr0 with the name of your own device)
 	
     `sudo -u arm /usr/bin/python3 /opt/arm/arm/ripper/main.py -d sr0`
 
+- Make sure the db file and folder is writeable by the arm user.
+
+    The default location is `/home/arm/db/`
 
 ## Other problems
 - Check ARM log files 
