@@ -1,4 +1,6 @@
-Please use the following as a template when submitting Issues/Features/Questions. If you're submitting an issue please remember to delete the log file, change the logging to DEBUG and then run arm again. Then submit the debug enabled arm log.
+Please use the following as a template when submitting Issues/Features/Questions. 
+
+**If you're submitting an issue please remember to delete the log file, change the logging to DEBUG and then run arm again. Then submit the debug enabled arm log.**
 
 ### Description
 [Description of Bug, Feature, Question, etc.]
