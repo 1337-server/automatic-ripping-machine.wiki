@@ -1,4 +1,21 @@
-## Current pre-release v2.5.3
+## Current pre-release -  v2.5.5
+- Added config for Machine Name and option to add to Notifications
+- Added option to include Job ID to notification title
+- Added JSON notification option
+- Added option to have Child servers display on Home Screen (includes Name from above)
+- Added Flask CORS (to allow cross-domain fetching for Child server status)
+- Added Eject to Abandon
+- Added option to check for 99 Track DRM (Mostly Disney DVDs) to arm_wrapper.sh
+- Rewrote arm_wrapper.sh to eliminate duplicate tasks. #82 
+- Incorporated upstream changes to install scripts (password can be passed into script, detect latest MakeMKV version)
+- Reordered some apt options in install scripts to make it easier to cross-diff quiet/"loud" versions
+- Modified install scripts to create /mnt/dev links and fstab entries for all sr devices
+- Reloudened Debian install script
+- Tested install scripts with Debian 11 and Ubuntu 21. Minor tweaks, added red to Ubuntu
+- Cleaned up a LOT of javascript in jobRefresh.js for UI. Modernized, stricter, added child watching
+
+
+## v2.5.3
    - Added Pagination to database and history pages
    - Updated database page to remove old card format
    - Added support for Android and IOS allowing better display on mobile devices
