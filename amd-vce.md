@@ -29,7 +29,10 @@ This script installs some additional requirements for Intel QSV, and was for Ubu
 You can use these commands 
 
 ``` 
-## Handbrake -  We use this one for the VCE preset; the normal handbrake repo doesnt include any profiles for VCE
+## Handbrake -  We use this one for the h.264 VCE preset
+## The HandBrake repo doesn't include and profiles for VCE h.264
+## If you dont need h.264 you can use
+###git clone https://github.com/HandBrake/HandBrake.git && cd HandBrake
 git clone https://github.com/1337-server/HandBrake.git && cd HandBrake
 ./configure --disable-gtk --enable-vce --launch-jobs=$(nproc) --launch
 sudo make --directory=build install
@@ -37,14 +40,17 @@ sudo make --directory=build install
 
 But you will need to make you sure have all the dependencies for your own distro. 
 
-## Other distros/linux version
+## Other distros/Linux version
 
 You can find full details for your own version from the Official HandBrake Documentation  [**HERE**](https://handbrake.fr/docs/en/1.3.0/developer/build-linux.html)
 You will need to install all the dependencies, then run
 
 ``` 
-## Handbrake -  We use this one for the VCE preset; the normal handbrake repo doesnt include and profiles for VCE
-git clone https://github.com/1337-server/HandBrake.git && cd HandBrake
+## Handbrake -  We use this one for the h.264 VCE preset
+## The HandBrake repo doesn't include and profiles for VCE h.264
+## If you dont need h.264 you can use
+###git clone https://github.com/HandBrake/HandBrake.git && cd HandBrake
+git clone https://github.com/HandBrake/HandBrake.git && cd HandBrake
 ./configure --disable-gtk --enable-qsv --enable-vce --launch-jobs=$(nproc) --launch
 sudo make --directory=build install
 ```
@@ -82,10 +88,12 @@ sudo usermod -a -G video arm
 sudo usermod -a -G render arm
 ```
 
-## If you want to use the original HandBrake repo
+## If you want to use the original HandBrake/HandBrake repo
 
 This means you need pull the repo and manually edit [libhb/handbrake/preset_builtin.h](https://github.com/HandBrake/HandBrake/blob/master/libhb/handbrake/preset_builtin.h)
-to add a AMD VCE profile.
+to add a h.264 VCE profile.
+
+If you dont need h.264 you can pull directly from https://github.com/HandBrake/HandBrake
 
 Then you can build HandBrake and use it for ARM.
 
