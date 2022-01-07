@@ -1,19 +1,19 @@
 # Troubleshooting
 
-## My arm wont start when i insert a disc ?
+## My arm won't start when I insert a disc ?
 
 When a disc is inserted, udev rules should launch a script (scripts/arm_wrapper.sh) that will launch ARM.  Here are some basic troubleshooting steps:
 - Look for empty.log.  
-  - Everytime you eject the cdrom, an entry should be entered in empty.log like:
+  - Every time you eject the CD-ROM, an entry should be entered in empty.log like:
   ```
   [2018-08-05 11:39:45] INFO ARM: main.<module> Drive appears to be empty or is not ready.  Exiting ARM.
   ```
-  - Empty.log should be in your logs directory as defined in your arm.yaml file.  If there is no empty.log file, or entries are not being entered when you eject the cdrom drive, then udev is not launching ARM correctly.  Check the instructions and make sure the symlink to 51-automedia.rules is set up right.  I've you've changed the link or the file contents you need to reload your udev rules with:
+  - Empty.log should be in your logs directory, as defined in your arm.yaml file.  If there is no empty.log file, or entries are not being entered when you eject the CD-ROM drive, then udev is not launching ARM correctly.  Check the instructions and make sure the symlink to 51-automedia.rules is set up right.  I've you've changed the link or the file contents you need to reload your udev rules with:
   ```
   sudo udevadm control --reload-rules 
   ```
 - Make sure the user arm has write permission to the locations you have set in your arm.yaml
-    You can test these permission by inserting a disc and running (remember to replace sr0 with the name of your own device)
+    You can test these permissions by inserting a disc and running (remember to replace sr0 with the name of your own device)
 	
     `sudo -u arm /usr/bin/python3 /opt/arm/arm/ripper/main.py -d sr0`
 
@@ -36,7 +36,7 @@ When a disc is inserted, udev rules should launch a script (scripts/arm_wrapper.
 If you need any help feel free to open an issue.  Please see the wiki about posting a DEBUG log.
 
 ## Changing logging to DEBUG mode
-  - Debugging mode is not enabled by default, but it offers a lot more information. If you're experiancing problems the first thing you should do is change logging to DEBUG
+  - Debugging mode is not enabled by default, but it offers a lot more information. If you're experiencing problems the first thing you should do is change logging to DEBUG
 
   - You can enable Debugging by changing `LOGLEVEL` in your [arm.yaml](https://github.com/1337-server/automatic-ripping-machine/wiki/arm.yaml) to `LOGLEVEL: "DEBUG"`
 
@@ -62,5 +62,9 @@ Run below to pick up the aliases
 sudo newaliases
 ```
 
+## UDF support - For users who built their own kernel
 
-### If you think you have experienced a new bug please open an issue.
+If you have built your own kernel, you must add UDF support when compiling or ARM will fail to work.
+
+
+### If you think you have experienced a new bug, please open an issue.
