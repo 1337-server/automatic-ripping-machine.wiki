@@ -11,7 +11,7 @@
 
    - [Open Media Vault/ Debian (Install script)](https://github.com/1337-server/automatic-ripping-machine/wiki/Setting-up-ARM-script-(Debian-OMV))
 
-   - [Ubuntu 20.04 (install script)](https://github.com/1337-server/automatic-ripping-machine/wiki/Setting-up-ARM-script-(Ubuntu))
+   - [Ubuntu 20.04 (install script)](https://github.com/1337-server/automatic-ripping-machine/wiki/Ubuntu-20.04-Automatic-Installation)
 
    - **Docker**
 
