@@ -90,6 +90,7 @@ cp docs/arm.yaml.sample arm.yaml
 mkdir /etc/arm/
 ln -s /opt/arm/arm.yaml /etc/arm/
 sudo chmod +x /opt/arm/scripts/arm_wrapper.sh
+sudo chmod +x /opt/arm/scripts/update_key.sh
 
 ```
 
