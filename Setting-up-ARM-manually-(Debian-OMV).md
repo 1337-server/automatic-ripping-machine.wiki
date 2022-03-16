@@ -1,10 +1,10 @@
 
 
-## Manual Install Guide
+## Manual Installation Guide
 
 ## Pre-Install (only if necessary)
 
-If you have a new DVD drive that you haven't used before, some require setting the region before they can play anything.  Be aware most DVD players only let you change the region a handful (4 or 5?) of times then lockout any further changes.  If your region is already set or you have a region free DVD drive you can skip this step.
+If you have a new DVD drive that you haven't used before, some require setting the region before they can play anything.  Be aware most DVD players only let you change the region a handful (4 or 5?) of times, then lockout any further changes.  If your region is already set, or you have a region free DVD drive, you can skip this step.
 
 ```bash
 sudo apt-get install regionset
@@ -13,7 +13,7 @@ sudo regionset /dev/sr0
 
 ## Install
 
-**Setup 'arm' user and ubuntu basics:**
+**Setup 'arm' user and Ubuntu basics:**
 
 Sets up graphics drivers, does Ubuntu update & Upgrade, gets Ubuntu to auto set up driver, and finally installs and setups up avahi-daemon
 ```
@@ -87,6 +87,7 @@ pip3 install -r requirements.txt
 ln -s /opt/arm/setup/51-automedia.rules /lib/udev/rules.d/
 ln -s /opt/arm/setup/.abcde.conf /home/arm/
 cp docs/arm.yaml.sample arm.yaml
+sudo chown arm:arm arm.yaml
 mkdir /etc/arm/
 ln -s /opt/arm/arm.yaml /etc/arm/
 sudo chmod +x /opt/arm/scripts/arm_wrapper.sh
@@ -155,13 +156,13 @@ You will need to visit your http://WEBSERVER_IP:WEBSERVER_PORT/setup
 							&#x26A0; &#x26A0; **!!!WARNING!!!** &#x26A0; &#x26A0;  					
 
 Visiting this page will delete your current database and create a new db file. You WILL lose jobs/tracks/etc from your database
-This will setup the new database, and ask you to make an admin account. Because of the changes to the armui its not possible to view/change/delete entries without logging in. 
-Due to these large number of changes to the database its not currently possible to upgrade without creating a new database, this may change later
+This will setup the new database, and ask you to make an admin account. Because of the changes to the ARMui it's not possible to view/change/delete entries without logging in. 
+Due to these large number of changes to the database it's not currently possible to upgrade without creating a new database, this may change later
 but for now you will lose all previous jobs/tracks/configs.
 
-Once it has delete the current database, it will redirect you to create an admin account. You must create an admin account to interact with the new ARMui
+Once it has deleted the current database, it will redirect you to create an admin account. You must create an admin account to interact with the new ARMui
 
-Alternativly you can insert a disc or trigger it manually by running 
+Alternatively, you can insert a disc or trigger it manually by running 
 ```
 /usr/bin/python3 /opt/arm/arm/ripper/main.py -d sr0 | at now
 ```
