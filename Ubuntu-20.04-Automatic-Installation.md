@@ -11,7 +11,7 @@ If running Ubuntu in a VM, make sure all disks are available to Ubuntu via hardw
 ```
 sudo apt install wget lsscsi
 lsscsi -g
-wget https://raw.githubusercontent.com/shitwolfymakes/automatic-ripping-machine/v2_devel/scripts/ubuntu-20.04-install.sh
+wget https://raw.githubusercontent.com/1337-server/automatic-ripping-machine/v2_devel/scripts/ubuntu-20.04-install.sh
 sudo chmod +x ubuntu-20.04-install.sh
 ```
 
