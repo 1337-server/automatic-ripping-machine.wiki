@@ -43,3 +43,8 @@ No live-specific post installation steps are needed
 
 ### Notes
 If you terminate a debugging run early, run `mount /dev/sr0` to make sure the disk is mounted before the next run. ARM will break if the disk is not mounted. 
+
+The default username and password is
+
+- Username: admin 
+- Password: password
