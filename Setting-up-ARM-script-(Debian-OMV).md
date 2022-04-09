@@ -40,9 +40,13 @@ This will setup the new database, and ask you to make an admin account. Because 
 Due to these large number of changes to the database its not currently possible to upgrade without creating a new database, this may change later
 but for now you will lose all previous jobs/tracks/configs.
 
-Once it has deleted the current database, it will redirect you to create an admin account. You must create an admin account to interact with the new ARMui.
+Once it has deleted the current database, it will redirect you to sign in. The default username and password is
 
-Alternatively you can insert a disc or trigger it manually by running 
+- Username: admin 
+- Password: password
+
+
+Alternatively, you can insert a disc or trigger it manually by running 
 `/usr/bin/python3 /opt/arm/arm/ripper/main.py -d sr0 | at now` in a terminal/ssh
 
 ### File Permissions 
