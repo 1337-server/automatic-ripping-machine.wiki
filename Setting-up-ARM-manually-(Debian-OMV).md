@@ -97,8 +97,8 @@ sudo chmod +x /opt/arm/scripts/update_key.sh
 
 ## Set up drives
 
-  Create mount point for each dvd drive.
-  If you don't know the device name try running `dmesg | grep -i -E '\b(dvd|cd)\b'`.  The mountpoint needs to be /mnt/dev/<device name>.
+  Create a mount point for each dvd drive.
+  If you don't know the device name, try running `dmesg | grep -i -E '\b(dvd|cd)\b'`.  The mountpoint needs to be /mnt/dev/<device name>.
   So if your device name is `sr0`, set the mountpoint with this command:
   ```bash
   sudo mkdir -p /mnt/dev/sr0
@@ -162,7 +162,11 @@ This will setup the new database, and ask you to make an admin account. Because 
 Due to these large number of changes to the database it's not currently possible to upgrade without creating a new database, this may change later
 but for now you will lose all previous jobs/tracks/configs.
 
-Once it has deleted the current database, it will redirect you to create an admin account. You must create an admin account to interact with the new ARMui
+Once it has deleted the current database, it will redirect you to sign in. The default username and password is
+
+- Username: admin 
+- Password: password
+
 
 Alternatively, you can insert a disc or trigger it manually by running 
 ```
