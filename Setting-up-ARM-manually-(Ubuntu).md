@@ -59,7 +59,7 @@ cd /opt
 sudo mkdir arm
 sudo chown arm:arm arm
 sudo chmod 775 arm
-sudo git clone https://github.com/1337-server/automatic-ripping-machine.git arm
+sudo git clone --recurse-submodules https://github.com/1337-server/automatic-ripping-machine.git arm
 sudo chown -R arm:arm arm
 cd arm
 sudo pip3 install -r requirements.txt 
@@ -76,8 +76,8 @@ sudo chmod +x /opt/arm/scripts/update_key.sh
 
 ### Set up drives
 
-  Create mount point for each dvd drive.
-  If you don't know the device name try running `dmesg | grep -i -E '\b(dvd|cd)\b'`.  The mountpoint needs to be /mnt/dev/<device name>.
+  Create a mount point for each dvd drive.
+  If you don't know the device name, try running `dmesg | grep -i -E '\b(dvd|cd)\b'`.  The mountpoint needs to be /mnt/dev/<device name>.
   So if your device name is `sr0`, set the mountpoint with this command:
   ```bash
   sudo mkdir -p /mnt/dev/sr0
