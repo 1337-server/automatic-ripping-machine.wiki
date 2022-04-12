@@ -31,20 +31,20 @@ apt-get install build-essential pkg-config libc6-dev libssl-dev libexpat1-dev li
 ```
 mkdir /makeMKV
 cd /makeMKV
-# see https://forum.makemkv.com/forum/viewtopic.php?f=3&t=224 for latest version number replace 1.16.3 with latest version
-wget https://www.makemkv.com/download/makemkv-bin-1.16.3.tar.gz
-wget https://www.makemkv.com/download/makemkv-oss-1.16.3.tar.gz
+# see https://forum.makemkv.com/forum/viewtopic.php?f=3&t=224 for latest version number replace 1.16.7 with latest version
+wget https://www.makemkv.com/download/makemkv-bin-1.16.7.tar.gz
+wget https://www.makemkv.com/download/makemkv-oss-1.16.7.tar.gz
 
 echo -e "${RED}Extracting MakeMKV${NC}"
-tar xvzf makemkv-oss-1.16.3.tar.gz
-tar xvzf makemkv-bin-1.16.3.tar.gz
+tar xvzf makemkv-oss-1.16.7.tar.gz
+tar xvzf makemkv-bin-1.16.7.tar.gz
 
-cd makemkv-oss-1.16.3
+cd makemkv-oss-1.16.7
 ./configure
 make
 sudo make install
 
-cd ../makemkv-bin-1.16.3
+cd ../makemkv-bin-1.16.7
 make
 sudo make install
 apt install ffmpeg
@@ -75,7 +75,7 @@ mkdir arm
 chown arm:arm arm
 chmod 775 arm
 ##my updated version
-git clone https://github.com/1337-server/automatic-ripping-machine.git arm
+git clone --recurse-submodules https://github.com/1337-server/automatic-ripping-machine.git arm
 ###stock
 #git clone https://github.com/automatic-ripping-machine/automatic-ripping-machine.git arm
 chown -R arm:arm arm
