@@ -3,15 +3,18 @@
 
 **Installation**
 
-   - [Ubuntu](https://github.com/1337-server/automatic-ripping-machine/wiki/Setting-up-ARM-manually-(Ubuntu))
+   - **Manual Install**
+
+       - [Ubuntu](https://github.com/1337-server/automatic-ripping-machine/wiki/Setting-up-ARM-manually-(Ubuntu))
    
-   - [Debian](https://github.com/1337-server/automatic-ripping-machine/wiki/Setting-up-ARM-manually-(Debian-OMV))
+       - [Debian](https://github.com/1337-server/automatic-ripping-machine/wiki/Setting-up-ARM-manually-(Debian-OMV))
 
-   - [Open Media Vault](https://github.com/1337-server/automatic-ripping-machine/wiki/Setting-up-ARM-manually-(Debian-OMV))
+       - [Open Media Vault](https://github.com/1337-server/automatic-ripping-machine/wiki/Setting-up-ARM-manually-(Debian-OMV))
 
-   - [Open Media Vault/ Debian (Install script)](https://github.com/1337-server/automatic-ripping-machine/wiki/Setting-up-ARM-script-(Debian-OMV))
+   - **Automatic script install**
+       - [Open Media Vault/ Debian (Install script)](https://github.com/1337-server/automatic-ripping-machine/wiki/Setting-up-ARM-script-(Debian-OMV))
 
-   - [Ubuntu 20.04 (install script)](https://github.com/1337-server/automatic-ripping-machine/wiki/Ubuntu-20.04-Automatic-Installation)
+       - [Ubuntu 20.04 (install script)](https://github.com/1337-server/automatic-ripping-machine/wiki/Ubuntu-20.04-Automatic-Installation)
 
    - **Docker**
 
