@@ -1,4 +1,54 @@
-## Current pre-release -  v2.5.5
+## Current pre-release -  v2.6.1
+   - Fixed Ubuntu 18 support
+   - Added submodule for arm dependencies
+   - Added port param to install script
+
+## v2.6.0
+   - Fixes #129 (Jobs arent removed from index when completed)
+   - Added MakeMKV progress in armui
+   - Added function to automatically update MakeMKV beta key
+   - Restructuring of makemkv.py, code cleanup and formatting
+   - Refactoring js code to reduce warnings/errors
+   - Refactoring of makemkv.py
+       - Fix bug in file sorting
+       - Added noqa tags for variables that aren't being used
+       - Removing unused variables from makemkv
+       - Nicer printing of the logging statement
+       - Make sure each title is transcoded in order
+
+   - Updated Ubuntu install scripts
+       - ---------- FIXES ----------
+       - fixed command to run under arm user & properly run without hanging script
+       - fixed errors and added logic
+       - Fixed permissions issue
+       - fixed out of order parameters
+       - fix for broken service start
+       - fix for 1337-server/automatic-ripping-machine issue #111 (Permissions error when editing the ARM Settings after fresh install)
+       - fix continuing error calling aplay in scripts
+       - ---------- ADDED ----------
+       - Added pycharm-community install
+       - Added ALSA install to script to avoid breakage on Ubuntu Server instances
+       - Added handling for arm group/user already existing
+       - Added installs for lsscsi and net-tools
+       - Added coloration to logging statements
+       - Added Markdown v3.3.4 explicitly to requirements.txt, to fix breaking change caused by 3.3.5 (see Python-Markdown/markdown#1203)
+       - Added logic to prevent duplicating fstab entries
+       - Added handling harness for script options
+       - Added logic to run proper installation function
+       - Added call for launch_setup
+       - Added now shows the ip of the site that's now running
+       - ---------- MOVED ----------
+       - Moved dev environment installation location
+       - Moved heredocs to custom files
+       - Moved checkout command a better spot
+       - ---------- OTHER ----------
+       - pycharm runs as "other", so the 777 is needed
+       - implemented install_arm_dev_env
+       - implemented launch_setup
+       - hard-coding path since the user folder is already created
+       - Refactored to run in correct dirs
+
+## v2.5.5
 - Added config for Machine Name and option to add to Notifications
 - Added option to include Job ID to notification title
 - Added JSON notification option
