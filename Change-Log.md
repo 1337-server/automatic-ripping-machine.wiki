@@ -1,7 +1,25 @@
-## Current pre-release -  v2.6.1
+## Current pre-release -  v2.6.x
    - Fixed Ubuntu 18 support
    - Added submodule for arm dependencies
    - Added port param to install script
+   - Fixed #126
+   - Fixed #143
+   - Fixed #154
+   - Fixed #155
+   - Fixed #157
+   - Fix for modal not showing fixperms text
+   - Added helper note/comment for makemkv codes
+   - Added git version to logging
+   - import_movies() refactored to be a little more readable
+   - Messages on database.html now follow the scroll position
+   - Refactored save_settings() to comply with sonarcloud
+   - send_movies.html now mostly client side, to save long page load times
+   - yes/no database buttons are now hidden when getting success/failed jobs 
+   - MakeMKV now fully respects the minlength from cfg (MakeMKV was ignoring anything below 2 mins)
+   - Music disc now eject on success or failure (eject removed from default abcde.config)
+   - Converted all js strings to template strings
+
+
 
 ## v2.6.0
    - Fixes #129 (Jobs arent removed from index when completed)
